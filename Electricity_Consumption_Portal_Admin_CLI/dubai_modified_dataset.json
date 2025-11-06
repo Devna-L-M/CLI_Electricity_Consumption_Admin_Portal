@@ -1,0 +1,4053 @@
+[
+    {
+        "consumer_id": "C001",
+        "name": "Community 111",
+        "monthly_usage": {
+            "April": 2139514.807,
+            "May": 1060745.453,
+            "June": 2642679.822,
+            "July": 3125713.884,
+            "August": 873637.029,
+            "September": 2298929.007,
+            "October": 1474605.85,
+            "November": 525663.326,
+            "December": 1923409.533,
+            "January": 2382864.086,
+            "February": 1217781.174,
+            "March": 1587406.818
+        }
+    },
+    {
+        "consumer_id": "C002",
+        "name": "Community 112",
+        "monthly_usage": {
+            "April": 4440759.436,
+            "May": 4945862.253,
+            "June": 7161147.977,
+            "July": 7694309.279,
+            "August": 7934217.961,
+            "September": 7501228.867,
+            "October": 6541242.1,
+            "November": 4184776.662,
+            "December": 3784906.664,
+            "January": 3253826.063,
+            "February": 3052902.294,
+            "March": 3290376.544
+        }
+    },
+    {
+        "consumer_id": "C003",
+        "name": "Community 113",
+        "monthly_usage": {
+            "April": 5682737.986,
+            "May": 6585306.878,
+            "June": 9054039.265,
+            "July": 9734250.016,
+            "August": 10005179.49,
+            "September": 9396126.327,
+            "October": 8161724.967,
+            "November": 5521224.774,
+            "December": 4486546.447,
+            "January": 3983567.112,
+            "February": 3894751.905,
+            "March": 4090377.372
+        }
+    },
+    {
+        "consumer_id": "C004",
+        "name": "Community 114",
+        "monthly_usage": {
+            "April": 4334554.265,
+            "May": 4601716.242,
+            "June": 6750100.721,
+            "July": 7379410.155,
+            "August": 7038332.158,
+            "September": 7416746.601,
+            "October": 6141432.138,
+            "November": 3906264.003,
+            "December": 3589050.877,
+            "January": 2943157.384,
+            "February": 2786899.901,
+            "March": 3087422.479
+        }
+    },
+    {
+        "consumer_id": "C005",
+        "name": "Community 115",
+        "monthly_usage": {
+            "April": 2843881.07,
+            "May": 2487324.642,
+            "June": 4141847.496,
+            "July": 4661774.049,
+            "August": 3889389.927,
+            "September": 4258277.605,
+            "October": 3939454.782,
+            "November": 2644773.903,
+            "December": 2201849.263,
+            "January": 1923914.793,
+            "February": 1671881.321,
+            "March": 2137729.063
+        }
+    },
+    {
+        "consumer_id": "C006",
+        "name": "Community 116",
+        "monthly_usage": {
+            "April": 6310956.107,
+            "May": 7561142.577,
+            "June": 10560202.81,
+            "July": 11068163.34,
+            "August": 11588413.33,
+            "September": 10832047.88,
+            "October": 9309495.724,
+            "November": 6029558.309,
+            "December": 4877162.384,
+            "January": 4195526.063,
+            "February": 4187774.455,
+            "March": 4490461.256
+        }
+    },
+    {
+        "consumer_id": "C007",
+        "name": "Community 117",
+        "monthly_usage": {
+            "April": 10771926.27,
+            "May": 12959471.46,
+            "June": 19217383.48,
+            "July": 20106935.36,
+            "August": 21260887.23,
+            "September": 19399657.2,
+            "October": 16352716.04,
+            "November": 10134097.17,
+            "December": 8078217.417,
+            "January": 6817632.464,
+            "February": 6662872.44,
+            "March": 7291674.175
+        }
+    },
+    {
+        "consumer_id": "C008",
+        "name": "Community 118",
+        "monthly_usage": {
+            "April": 19269994.24,
+            "May": 24531691.95,
+            "June": 33104768.86,
+            "July": 36418903.19,
+            "August": 37581005.3,
+            "September": 35132070.48,
+            "October": 31146524.26,
+            "November": 19168909.37,
+            "December": 16710275.48,
+            "January": 13789499.57,
+            "February": 13807141.85,
+            "March": 14226741.68
+        }
+    },
+    {
+        "consumer_id": "C009",
+        "name": "Community 119",
+        "monthly_usage": {
+            "April": 20189790.53,
+            "May": 11537439.85,
+            "June": 22728241.41,
+            "July": 27144249.36,
+            "August": 15167720.31,
+            "September": 23173799.95,
+            "October": 12812088.66,
+            "November": 6255506.989,
+            "December": 17151917.62,
+            "January": 18632440.48,
+            "February": 7456939.489,
+            "March": 15133139.13
+        }
+    },
+    {
+        "consumer_id": "C010",
+        "name": "Community 121",
+        "monthly_usage": {
+            "April": 1857823.366,
+            "May": 1380050.424,
+            "June": 2286131.287,
+            "July": 2788674.852,
+            "August": 1579392.92,
+            "September": 2344610.298,
+            "October": 987084.68,
+            "November": 762034.372,
+            "December": 1429196.37,
+            "January": 1376655.501,
+            "February": 454930.383,
+            "March": 1421929.39
+        }
+    },
+    {
+        "consumer_id": "C011",
+        "name": "Community 122",
+        "monthly_usage": {
+            "April": 8794005.013,
+            "May": 8959787.437,
+            "June": 14399850.68,
+            "July": 16475910.44,
+            "August": 13273023.67,
+            "September": 13876904.62,
+            "October": 10389052.85,
+            "November": 5491831.373,
+            "December": 6302049.912,
+            "January": 5815649.543,
+            "February": 4261256.167,
+            "March": 6058410.952
+        }
+    },
+    {
+        "consumer_id": "C012",
+        "name": "Community 123",
+        "monthly_usage": {
+            "April": 13030659.28,
+            "May": 15579012.49,
+            "June": 22720624.31,
+            "July": 25630722.94,
+            "August": 23696051.27,
+            "September": 22575153.08,
+            "October": 20131978.85,
+            "November": 11855324.71,
+            "December": 11650042.74,
+            "January": 10058273.37,
+            "February": 9115998.48,
+            "March": 9620539.815
+        }
+    },
+    {
+        "consumer_id": "C013",
+        "name": "Community 124",
+        "monthly_usage": {
+            "April": 43506112.34,
+            "May": 46727461.08,
+            "June": 66195765.22,
+            "July": 73845462.34,
+            "August": 68752382.52,
+            "September": 66406670.98,
+            "October": 56289924.94,
+            "November": 36650056.64,
+            "December": 36256318.3,
+            "January": 32681575.82,
+            "February": 29478114.8,
+            "March": 35415794.39
+        }
+    },
+    {
+        "consumer_id": "C014",
+        "name": "Community 125",
+        "monthly_usage": {
+            "April": 10968299.1,
+            "May": 9771265.903,
+            "June": 15396556.19,
+            "July": 17103814.53,
+            "August": 13197418.49,
+            "September": 14165450.23,
+            "October": 11477805.31,
+            "November": 7442662.621,
+            "December": 8434432.637,
+            "January": 8655683.687,
+            "February": 7026295.066,
+            "March": 9320207.222
+        }
+    },
+    {
+        "consumer_id": "C015",
+        "name": "Community 126",
+        "monthly_usage": {
+            "April": 6482515.24,
+            "May": 8208544.761,
+            "June": 11610886.12,
+            "July": 12774710.53,
+            "August": 12272356.09,
+            "September": 11280324.87,
+            "October": 9219163.333,
+            "November": 5132584.338,
+            "December": 4851561.794,
+            "January": 4587127.811,
+            "February": 3474582.901,
+            "March": 4624740.785
+        }
+    },
+    {
+        "consumer_id": "C016",
+        "name": "Community 127",
+        "monthly_usage": {
+            "April": 16396374.31,
+            "May": 22594909.42,
+            "June": 29877544.97,
+            "July": 32199164.22,
+            "August": 33403455.16,
+            "September": 30035306.77,
+            "October": 26976608.2,
+            "November": 15450087.58,
+            "December": 12476158.73,
+            "January": 10633952.82,
+            "February": 9054825.237,
+            "March": 12256746.61
+        }
+    },
+    {
+        "consumer_id": "C017",
+        "name": "Community 128",
+        "monthly_usage": {
+            "April": 6868620.078,
+            "May": 6877397.595,
+            "June": 9931865.911,
+            "July": 11454273.92,
+            "August": 10610118.36,
+            "September": 10244184.75,
+            "October": 8515065.354,
+            "November": 5648115.48,
+            "December": 5553078.299,
+            "January": 4883402.412,
+            "February": 3923521.069,
+            "March": 5590809.219
+        }
+    },
+    {
+        "consumer_id": "C018",
+        "name": "Community 129",
+        "monthly_usage": {
+            "April": 28010053.27,
+            "May": 29293495.92,
+            "June": 40347469.55,
+            "July": 44152973.88,
+            "August": 31935606.27,
+            "September": 38459007.33,
+            "October": 27885758.2,
+            "November": 20860601.67,
+            "December": 25726413.04,
+            "January": 25078855.32,
+            "February": 15226623.56,
+            "March": 22536277.85
+        }
+    },
+    {
+        "consumer_id": "C019",
+        "name": "Community 131",
+        "monthly_usage": {
+            "April": 603941.224,
+            "May": 416309.553,
+            "June": 747945.865,
+            "July": 931212.056,
+            "August": 829738.212,
+            "September": 815230.103,
+            "October": 657226.293,
+            "November": 463668.02,
+            "December": 538496.199,
+            "January": 554601.935,
+            "February": 353314.043,
+            "March": 527946.867
+        }
+    },
+    {
+        "consumer_id": "C020",
+        "name": "Community 132",
+        "monthly_usage": {
+            "April": 4162288.735,
+            "May": 6483604.81,
+            "June": 8744084.78,
+            "July": 9246058.708,
+            "August": 9578815.451,
+            "September": 8797937.833,
+            "October": 7402418.854,
+            "November": 3696146.349,
+            "December": 2566282.513,
+            "January": 2262649.343,
+            "February": 2009946.601,
+            "March": 2758246.037
+        }
+    },
+    {
+        "consumer_id": "C021",
+        "name": "Community 133",
+        "monthly_usage": {
+            "April": 13610377.78,
+            "May": 16866114.6,
+            "June": 22279104.52,
+            "July": 23895625.95,
+            "August": 23545149.38,
+            "September": 21784144.29,
+            "October": 19363681.54,
+            "November": 12587819.74,
+            "December": 10860560.83,
+            "January": 9773900.498,
+            "February": 8391924.153,
+            "March": 10967432.13
+        }
+    },
+    {
+        "consumer_id": "C022",
+        "name": "Community 134",
+        "monthly_usage": {
+            "April": 10685091.62,
+            "May": 13055728.76,
+            "June": 17078614.48,
+            "July": 18247943.01,
+            "August": 17358192.92,
+            "September": 16975094.46,
+            "October": 15069725.71,
+            "November": 9361031.196,
+            "December": 9097803.071,
+            "January": 8591505.192,
+            "February": 7310854.516,
+            "March": 8711787.417
+        }
+    },
+    {
+        "consumer_id": "C023",
+        "name": "Community 141",
+        "monthly_usage": {
+            "April": 0.0,
+            "May": 0.0,
+            "June": 0.0,
+            "July": 0.0,
+            "August": 0.0,
+            "September": 0.0,
+            "October": 0.0,
+            "November": 0.0,
+            "December": 0.0,
+            "January": 0.0
+        }
+    },
+    {
+        "consumer_id": "C024",
+        "name": "Community 213",
+        "monthly_usage": {
+            "April": 1125890.127,
+            "May": 1560609.934,
+            "June": 2151686.233,
+            "July": 2409652.043,
+            "August": 2298553.306,
+            "September": 2012252.814,
+            "October": 1750829.608,
+            "November": 941323.132,
+            "December": 692492.826,
+            "January": 633380.906,
+            "February": 601179.108,
+            "March": 726676.053
+        }
+    },
+    {
+        "consumer_id": "C025",
+        "name": "Community 214",
+        "monthly_usage": {
+            "April": 28845117.86,
+            "May": 26408715.48,
+            "June": 37291655.06,
+            "July": 44016735.63,
+            "August": 36420149.59,
+            "September": 38079527.68,
+            "October": 30516934.94,
+            "November": 22241432.7,
+            "December": 20882245.98,
+            "January": 23870157.86,
+            "February": 16180246.56,
+            "March": 21902516.64
+        }
+    },
+    {
+        "consumer_id": "C026",
+        "name": "Community 215",
+        "monthly_usage": {
+            "April": 13311584.19,
+            "May": 13300719.75,
+            "June": 17066735.69,
+            "July": 19565732.17,
+            "August": 17713021.64,
+            "September": 16976616.78,
+            "October": 15035669.53,
+            "November": 10619002.71,
+            "December": 10898614.17,
+            "January": 11058587.7,
+            "February": 9282482.957,
+            "March": 11125290.11
+        }
+    },
+    {
+        "consumer_id": "C027",
+        "name": "Community 216",
+        "monthly_usage": {
+            "April": 13070051.03,
+            "May": 16174749.03,
+            "June": 22982649.86,
+            "July": 26202310.35,
+            "August": 23635837.47,
+            "September": 22280959.44,
+            "October": 19238718.67,
+            "November": 10176605.19,
+            "December": 7848196.743,
+            "January": 8031493.834,
+            "February": 6776708.151,
+            "March": 8416290.628
+        }
+    },
+    {
+        "consumer_id": "C028",
+        "name": "Community 221",
+        "monthly_usage": {
+            "April": 80215546.59,
+            "May": 34330792.02,
+            "June": 71390051.46,
+            "July": 116002059.2,
+            "August": 53228891.85,
+            "September": 76287216.39,
+            "October": 38678943.69,
+            "November": 10236453.68,
+            "December": 58736032.09,
+            "January": 74147352.32,
+            "February": 26607970.81,
+            "March": 51733062.35
+        }
+    },
+    {
+        "consumer_id": "C029",
+        "name": "Community 226",
+        "monthly_usage": {
+            "April": 8126289.192,
+            "May": 7471498.82,
+            "June": 11382912.72,
+            "July": 13611682.58,
+            "August": 11114973.76,
+            "September": 11596067.96,
+            "October": 9792375.135,
+            "November": 4788627.93,
+            "December": 5421582.862,
+            "January": 6404170.374,
+            "February": 5075785.906,
+            "March": 5726632.104
+        }
+    },
+    {
+        "consumer_id": "C030",
+        "name": "Community 227",
+        "monthly_usage": {
+            "April": 2252720.411,
+            "May": 3104912.663,
+            "June": 4194610.766,
+            "July": 4598202.463,
+            "August": 4802178.702,
+            "September": 4120299.391,
+            "October": 3728438.42,
+            "November": 2179824.826,
+            "December": 1593923.658,
+            "January": 1459924.313,
+            "February": 1233039.836,
+            "March": 1532439.054
+        }
+    },
+    {
+        "consumer_id": "C031",
+        "name": "Community 228",
+        "monthly_usage": {
+            "April": 5937513.339,
+            "May": 8311450.848,
+            "June": 10952860.57,
+            "July": 11729942.47,
+            "August": 12074107.46,
+            "September": 10550699.58,
+            "October": 9535795.463,
+            "November": 5114850.205,
+            "December": 3738024.757,
+            "January": 3462209.141,
+            "February": 3222415.068,
+            "March": 4019661.082
+        }
+    },
+    {
+        "consumer_id": "C032",
+        "name": "Community 231",
+        "monthly_usage": {
+            "April": 12695671.71,
+            "May": 15431918.3,
+            "June": 20572167.93,
+            "July": 22603842.99,
+            "August": 22908599.27,
+            "September": 20518137.69,
+            "October": 19307088.51,
+            "November": 12891420.53,
+            "December": 11854585.62,
+            "January": 11647770.86,
+            "February": 9938479.219,
+            "March": 10142554.56
+        }
+    },
+    {
+        "consumer_id": "C033",
+        "name": "Community 232",
+        "monthly_usage": {
+            "April": 17784813.19,
+            "May": 21667681.39,
+            "June": 30184735.33,
+            "July": 32458327.61,
+            "August": 31518925.62,
+            "September": 30078330.72,
+            "October": 26257733.96,
+            "November": 14541511.05,
+            "December": 11856913.14,
+            "January": 12388031.22,
+            "February": 11304891.07,
+            "March": 13385964.09
+        }
+    },
+    {
+        "consumer_id": "C034",
+        "name": "Community 233",
+        "monthly_usage": {
+            "April": 7990928.292,
+            "May": 8473465.203,
+            "June": 11842970.11,
+            "July": 13680164.59,
+            "August": 12543673.29,
+            "September": 11866220.38,
+            "October": 10463641.36,
+            "November": 5998034.821,
+            "December": 5667360.482,
+            "January": 5832175.816,
+            "February": 4331744.168,
+            "March": 5917304.698
+        }
+    },
+    {
+        "consumer_id": "C035",
+        "name": "Community 234",
+        "monthly_usage": {
+            "April": 3333153.806,
+            "May": 4647823.38,
+            "June": 6065665.612,
+            "July": 6625069.863,
+            "August": 6543097.319,
+            "September": 5758678.568,
+            "October": 5366505.42,
+            "November": 3023652.752,
+            "December": 2338414.728,
+            "January": 2120445.746,
+            "February": 1576302.931,
+            "March": 2330310.592
+        }
+    },
+    {
+        "consumer_id": "C036",
+        "name": "Community 237",
+        "monthly_usage": {
+            "April": 3905.444,
+            "May": 4281.15,
+            "June": 4633.237,
+            "July": 4837.162,
+            "August": 5248.404,
+            "September": 4721.987,
+            "October": 4539.22,
+            "November": 3533.259,
+            "December": 3209.928,
+            "January": 2961.616,
+            "February": 896.327,
+            "March": 3192.416
+        }
+    },
+    {
+        "consumer_id": "C037",
+        "name": "Community 238",
+        "monthly_usage": {
+            "April": 3878.202,
+            "May": 4811.771,
+            "June": 4896.991,
+            "July": 5814.927,
+            "August": 6442.447,
+            "September": 5594.506,
+            "October": 5460.04,
+            "November": 5832.596,
+            "December": 6246.384,
+            "January": 4518.893,
+            "February": 1554.777,
+            "March": 3440.876
+        }
+    },
+    {
+        "consumer_id": "C038",
+        "name": "Community 241",
+        "monthly_usage": {
+            "April": 19333854.18,
+            "May": 25038839.07,
+            "June": 34162646.57,
+            "July": 36440885.93,
+            "August": 38197222.03,
+            "September": 35995206.51,
+            "October": 32026763.87,
+            "November": 18581404.44,
+            "December": 14675431.71,
+            "January": 13862831.85,
+            "February": 12672463.82,
+            "March": 14162722.01
+        }
+    },
+    {
+        "consumer_id": "C039",
+        "name": "Community 242",
+        "monthly_usage": {
+            "April": 6065872.908,
+            "May": 7053272.018,
+            "June": 9544610.624,
+            "July": 10150651.84,
+            "August": 10276030.45,
+            "September": 9591821.18,
+            "October": 8102372.066,
+            "November": 5175067.732,
+            "December": 4995982.516,
+            "January": 4834862.07,
+            "February": 4121007.359,
+            "March": 5097656.185
+        }
+    },
+    {
+        "consumer_id": "C040",
+        "name": "Community 243",
+        "monthly_usage": {
+            "April": 4625923.517,
+            "May": 5701441.881,
+            "June": 7219391.361,
+            "July": 7806806.878,
+            "August": 7993491.34,
+            "September": 7005546.84,
+            "October": 6636579.233,
+            "November": 4322835.933,
+            "December": 3591982.954,
+            "January": 3328284.672,
+            "February": 2985888.843,
+            "March": 3662396.857
+        }
+    },
+    {
+        "consumer_id": "C041",
+        "name": "Community 244",
+        "monthly_usage": {
+            "April": 2563041.469,
+            "May": 3707776.893,
+            "June": 4970694.115,
+            "July": 5374576.326,
+            "August": 5750161.393,
+            "September": 4908325.562,
+            "October": 4497058.34,
+            "November": 2495664.087,
+            "December": 1776200.958,
+            "January": 1674041.746,
+            "February": 1546148.407,
+            "March": 1720317.767
+        }
+    },
+    {
+        "consumer_id": "C042",
+        "name": "Community 245",
+        "monthly_usage": {
+            "April": 14018063.61,
+            "May": 18009198.95,
+            "June": 24669573.53,
+            "July": 26510768.59,
+            "August": 25860228.99,
+            "September": 23990315.36,
+            "October": 22072326.09,
+            "November": 12679064.12,
+            "December": 10030270.77,
+            "January": 9623264.917,
+            "February": 8152327.01,
+            "March": 9816723.59
+        }
+    },
+    {
+        "consumer_id": "C043",
+        "name": "Community 246",
+        "monthly_usage": {
+            "April": 4267667.958,
+            "May": 4566551.454,
+            "June": 6370116.715,
+            "July": 7139603.25,
+            "August": 7179009.964,
+            "September": 6702908.868,
+            "October": 6347242.319,
+            "November": 4150623.646,
+            "December": 3660659.497,
+            "January": 3458286.888,
+            "February": 2944227.314,
+            "March": 3388917.869
+        }
+    },
+    {
+        "consumer_id": "C044",
+        "name": "Community 247",
+        "monthly_usage": {
+            "April": 2950686.571,
+            "May": 3595251.506,
+            "June": 4497221.819,
+            "July": 4970004.893,
+            "August": 5354631.944,
+            "September": 4736567.295,
+            "October": 4783854.397,
+            "November": 3079193.508,
+            "December": 2568624.622,
+            "January": 2487171.379,
+            "February": 2127390.279,
+            "March": 2406809.36
+        }
+    },
+    {
+        "consumer_id": "C045",
+        "name": "Community 248",
+        "monthly_usage": {
+            "April": 2336734.758,
+            "May": 2820663.906,
+            "June": 3574887.385,
+            "July": 4023319.858,
+            "August": 4316849.297,
+            "September": 3820691.857,
+            "October": 3698314.44,
+            "November": 2691630.904,
+            "December": 2567980.697,
+            "January": 2481633.247,
+            "February": 2109756.688,
+            "March": 1761714.836
+        }
+    },
+    {
+        "consumer_id": "C046",
+        "name": "Community 251",
+        "monthly_usage": {
+            "April": 34321498.95,
+            "May": 42624168.54,
+            "June": 56021559.32,
+            "July": 61074021.35,
+            "August": 56114824.11,
+            "September": 50448107.11,
+            "October": 43591151.23,
+            "November": 26139038.05,
+            "December": 25505688.25,
+            "January": 26023467.3,
+            "February": 18845699.17,
+            "March": 21353071.46
+        }
+    },
+    {
+        "consumer_id": "C047",
+        "name": "Community 252",
+        "monthly_usage": {
+            "April": 153395.766,
+            "May": 153901.286,
+            "June": 167773.015,
+            "July": 164297.046,
+            "August": 47195.6,
+            "September": 63774.035,
+            "October": 186187.78,
+            "November": 159704.126,
+            "December": 149820.973,
+            "January": 214555.747,
+            "February": 189097.954,
+            "March": 131526.862
+        }
+    },
+    {
+        "consumer_id": "C048",
+        "name": "Community 261",
+        "monthly_usage": {
+            "April": 6986604.127,
+            "May": 8784029.242,
+            "June": 11340183.19,
+            "July": 13799305.71,
+            "August": 13374399.99,
+            "September": 11613807.7,
+            "October": 11219429.53,
+            "November": 7145766.03,
+            "December": 5737770.196,
+            "January": 5646216.861,
+            "February": 4813711.583,
+            "March": 4245396.763
+        }
+    },
+    {
+        "consumer_id": "C049",
+        "name": "Community 262",
+        "monthly_usage": {
+            "April": 13411168.3,
+            "May": 17876008.12,
+            "June": 23590827.25,
+            "July": 25505637.0,
+            "August": 25601864.87,
+            "September": 22351878.97,
+            "October": 20565382.48,
+            "November": 12727577.89,
+            "December": 9870033.492,
+            "January": 9695510.206,
+            "February": 8113359.04,
+            "March": 9071658.477
+        }
+    },
+    {
+        "consumer_id": "C050",
+        "name": "Community 263",
+        "monthly_usage": {
+            "April": 7467145.351,
+            "May": 10661105.05,
+            "June": 14542917.72,
+            "July": 15796515.42,
+            "August": 15534206.28,
+            "September": 13408617.45,
+            "October": 12147721.05,
+            "November": 7164339.246,
+            "December": 5046738.806,
+            "January": 4849847.755,
+            "February": 4225280.75,
+            "March": 4866235.257
+        }
+    },
+    {
+        "consumer_id": "C051",
+        "name": "Community 264",
+        "monthly_usage": {
+            "April": 29453335.91,
+            "May": 35142321.52,
+            "June": 46240440.57,
+            "July": 60234560.23,
+            "August": 54705629.22,
+            "September": 43241696.03,
+            "October": 39612314.85,
+            "November": 21838399.72,
+            "December": 17306682.41,
+            "January": 17605943.63,
+            "February": 13703473.34,
+            "March": 17737085.81
+        }
+    },
+    {
+        "consumer_id": "C052",
+        "name": "Community 265",
+        "monthly_usage": {
+            "April": 5478159.493,
+            "May": 7615909.237,
+            "June": 10261767.12,
+            "July": 11214007.7,
+            "August": 11354355.59,
+            "September": 9712895.984,
+            "October": 8654740.179,
+            "November": 5059126.125,
+            "December": 3573441.521,
+            "January": 3428752.764,
+            "February": 3113350.284,
+            "March": 3585821.81
+        }
+    },
+    {
+        "consumer_id": "C053",
+        "name": "Community 266",
+        "monthly_usage": {
+            "April": 1117629.351,
+            "May": 1591052.585,
+            "June": 2183723.067,
+            "July": 2386473.818,
+            "August": 2384058.522,
+            "September": 2039636.848,
+            "October": 2654309.58,
+            "November": 2281590.465,
+            "December": 1667780.502,
+            "January": 1574607.547,
+            "February": 1381091.509,
+            "March": 742279.329
+        }
+    },
+    {
+        "consumer_id": "C054",
+        "name": "Community 267",
+        "monthly_usage": {
+            "December": 39673.825,
+            "January": 30850.336,
+            "February": 30250.48,
+            "March": 18555.477,
+            "April": 18694.581,
+            "May": 33960.511,
+            "June": 123154.287,
+            "July": 123337.513,
+            "August": 120848.589,
+            "September": 109638.262,
+            "October": 101331.39,
+            "November": 62047.137
+        }
+    },
+    {
+        "consumer_id": "C055",
+        "name": "Community 268",
+        "monthly_usage": {
+            "April": 1645218.638,
+            "May": 2340919.348,
+            "June": 3178599.529,
+            "July": 3415479.881,
+            "August": 3517104.468,
+            "September": 3014707.542,
+            "October": 2595519.78,
+            "November": 1507094.247,
+            "December": 1044808.952,
+            "January": 958698.514,
+            "February": 877367.159,
+            "March": 1059010.384
+        }
+    },
+    {
+        "consumer_id": "C056",
+        "name": "Community 271",
+        "monthly_usage": {
+            "April": 3592381.197,
+            "May": 4409182.437,
+            "June": 5533935.582,
+            "July": 6280318.799,
+            "August": 6134729.818,
+            "September": 5275882.814,
+            "October": 5374748.9,
+            "November": 3704154.604,
+            "December": 3026007.223,
+            "January": 3300443.41,
+            "February": 2735005.019,
+            "March": 2516848.693
+        }
+    },
+    {
+        "consumer_id": "C057",
+        "name": "Community 281",
+        "monthly_usage": {
+            "April": 8100833.171,
+            "May": 11082313.27,
+            "June": 14753616.19,
+            "July": 16016447.52,
+            "August": 16159059.59,
+            "September": 14203250.47,
+            "October": 17062593.68,
+            "November": 13209430.58,
+            "December": 9838255.197,
+            "January": 9599935.648,
+            "February": 8562513.254,
+            "March": 5505667.603
+        }
+    },
+    {
+        "consumer_id": "C058",
+        "name": "Community 282",
+        "monthly_usage": {
+            "April": 2057563.031,
+            "May": 2668530.121,
+            "June": 3581125.486,
+            "July": 4058332.494,
+            "August": 4120398.416,
+            "September": 3637178.571,
+            "October": 4199265.677,
+            "November": 3169203.42,
+            "December": 2576754.065,
+            "January": 2652455.427,
+            "February": 2327110.973,
+            "March": 1494595.723
+        }
+    },
+    {
+        "consumer_id": "C059",
+        "name": "Community 283",
+        "monthly_usage": {
+            "April": 737916.311,
+            "May": 963524.84,
+            "June": 1209169.911,
+            "July": 1280761.201,
+            "August": 1202087.509,
+            "September": 1112493.99,
+            "October": 1173206.03,
+            "November": 1590226.568,
+            "December": 1894673.292,
+            "January": 1790205.536,
+            "February": 1494400.554,
+            "March": 539489.928
+        }
+    },
+    {
+        "consumer_id": "C060",
+        "name": "Community 284",
+        "monthly_usage": {
+            "April": 937079.478,
+            "May": 985497.983,
+            "June": 1290498.789,
+            "July": 1903765.066,
+            "August": 1642775.679,
+            "September": 1151485.552,
+            "October": 1116983.55,
+            "November": 1007944.179,
+            "December": 972974.0,
+            "January": 925080.363,
+            "February": 883483.211,
+            "March": 616094.983
+        }
+    },
+    {
+        "consumer_id": "C061",
+        "name": "Community 302",
+        "monthly_usage": {
+            "January": 2238437.629,
+            "February": 1812177.005,
+            "March": 997174.53,
+            "April": 954306.97,
+            "May": 950959.785,
+            "June": 964441.71,
+            "July": 927981.379,
+            "August": 1056751.216,
+            "September": 1005841.18,
+            "October": 1166131.613,
+            "November": 1127113.44,
+            "December": 1975047.422
+        }
+    },
+    {
+        "consumer_id": "C062",
+        "name": "Community 304",
+        "monthly_usage": {
+            "October": 184144.97,
+            "November": 72609.38,
+            "December": 186772.501,
+            "January": 225213.215,
+            "February": 185000.413
+        }
+    },
+    {
+        "consumer_id": "C063",
+        "name": "Community 311",
+        "monthly_usage": {
+            "April": 2544325.49,
+            "May": 2068523.097,
+            "June": 2887808.697,
+            "July": 3366599.725,
+            "August": 2664017.108,
+            "September": 3250156.448,
+            "October": 2496860.478,
+            "November": 1334301.916,
+            "December": 2210823.285,
+            "January": 2339133.113,
+            "February": 1614872.737,
+            "March": 2228645.366
+        }
+    },
+    {
+        "consumer_id": "C064",
+        "name": "Community 312",
+        "monthly_usage": {
+            "April": 18798712.5,
+            "May": 21949199.79,
+            "June": 31968379.86,
+            "July": 33262283.32,
+            "August": 33020964.64,
+            "September": 32015210.08,
+            "October": 26384955.55,
+            "November": 15919776.97,
+            "December": 15129202.36,
+            "January": 12591888.91,
+            "February": 11797019.67,
+            "March": 13553985.56
+        }
+    },
+    {
+        "consumer_id": "C065",
+        "name": "Community 313",
+        "monthly_usage": {
+            "April": 10026931.24,
+            "May": 12671734.42,
+            "June": 18422519.14,
+            "July": 18551120.33,
+            "August": 18083817.61,
+            "September": 17668967.63,
+            "October": 15161352.39,
+            "November": 9845996.562,
+            "December": 10328455.29,
+            "January": 9046005.212,
+            "February": 7763478.056,
+            "March": 7535818.569
+        }
+    },
+    {
+        "consumer_id": "C066",
+        "name": "Community 314",
+        "monthly_usage": {
+            "April": 4073820.189,
+            "May": 4539083.562,
+            "June": 7004512.38,
+            "July": 7081019.321,
+            "August": 6630485.068,
+            "September": 6943027.932,
+            "October": 5863877.916,
+            "November": 4150263.557,
+            "December": 4570383.867,
+            "January": 4111597.039,
+            "February": 2966039.02,
+            "March": 3211308.15
+        }
+    },
+    {
+        "consumer_id": "C067",
+        "name": "Community 315",
+        "monthly_usage": {
+            "April": 24280261.75,
+            "May": 16378867.18,
+            "June": 30029068.87,
+            "July": 37027437.77,
+            "August": 18238005.62,
+            "September": 28462871.53,
+            "October": 20555369.03,
+            "November": 11276804.52,
+            "December": 21102399.15,
+            "January": 22827365.82,
+            "February": 10956912.26,
+            "March": 19570619.0
+        }
+    },
+    {
+        "consumer_id": "C068",
+        "name": "Community 316",
+        "monthly_usage": {
+            "April": 18360279.7,
+            "May": 22047217.2,
+            "June": 32151446.91,
+            "July": 32730402.15,
+            "August": 33055065.64,
+            "September": 31697169.5,
+            "October": 25860976.2,
+            "November": 17400559.47,
+            "December": 16447754.69,
+            "January": 14512988.67,
+            "February": 13148134.83,
+            "March": 14426098.16
+        }
+    },
+    {
+        "consumer_id": "C069",
+        "name": "Community 317",
+        "monthly_usage": {
+            "April": 30044310.13,
+            "May": 32056459.57,
+            "June": 46787346.3,
+            "July": 52425333.68,
+            "August": 45842909.13,
+            "September": 46989791.3,
+            "October": 38469215.59,
+            "November": 26517412.06,
+            "December": 26663441.58,
+            "January": 24376773.3,
+            "February": 21609378.6,
+            "March": 23755391.9
+        }
+    },
+    {
+        "consumer_id": "C070",
+        "name": "Community 318",
+        "monthly_usage": {
+            "April": 32671599.16,
+            "May": 39042373.96,
+            "June": 53858230.5,
+            "July": 59179616.49,
+            "August": 56285972.65,
+            "September": 54374667.13,
+            "October": 46858842.61,
+            "November": 27940050.96,
+            "December": 26785068.66,
+            "January": 23289491.74,
+            "February": 20524600.18,
+            "March": 24946620.93
+        }
+    },
+    {
+        "consumer_id": "C071",
+        "name": "Community 319",
+        "monthly_usage": {
+            "April": 16765399.48,
+            "May": 16985676.75,
+            "June": 24576625.61,
+            "July": 27284618.6,
+            "August": 21453130.41,
+            "September": 24571902.31,
+            "October": 21777435.32,
+            "November": 13462974.68,
+            "December": 15365034.68,
+            "January": 14666491.57,
+            "February": 9553938.26,
+            "March": 13992750.73
+        }
+    },
+    {
+        "consumer_id": "C072",
+        "name": "Community 321",
+        "monthly_usage": {
+            "April": 10208829.27,
+            "May": 8514592.549,
+            "June": 13925656.94,
+            "July": 16401239.36,
+            "August": 11345878.36,
+            "September": 13117970.12,
+            "October": 11837711.38,
+            "November": 7606918.507,
+            "December": 12617231.88,
+            "January": 14620422.95,
+            "February": 9198009.2,
+            "March": 8290787.319
+        }
+    },
+    {
+        "consumer_id": "C073",
+        "name": "Community 322",
+        "monthly_usage": {
+            "April": 6268336.476,
+            "May": 7761019.822,
+            "June": 10545552.27,
+            "July": 11499746.62,
+            "August": 11193343.64,
+            "September": 10405565.58,
+            "October": 9397898.117,
+            "November": 5581680.757,
+            "December": 5239493.077,
+            "January": 4853759.972,
+            "February": 4360992.307,
+            "March": 4917162.026
+        }
+    },
+    {
+        "consumer_id": "C074",
+        "name": "Community 323",
+        "monthly_usage": {
+            "April": 8947135.012,
+            "May": 10627314.19,
+            "June": 14881759.7,
+            "July": 16359933.8,
+            "August": 14675949.88,
+            "September": 14220665.79,
+            "October": 11558487.03,
+            "November": 6482147.793,
+            "December": 6670327.596,
+            "January": 6133380.823,
+            "February": 4525766.106,
+            "March": 6663417.221
+        }
+    },
+    {
+        "consumer_id": "C075",
+        "name": "Community 324",
+        "monthly_usage": {
+            "April": 2741524.086,
+            "May": 2656606.143,
+            "June": 3604224.297,
+            "July": 4073152.518,
+            "August": 1982520.73,
+            "September": 2860726.38,
+            "October": 2303589.38,
+            "November": 1591150.49,
+            "December": 1012459.141,
+            "January": 1934177.457,
+            "February": 1521100.87,
+            "March": 1991375.136
+        }
+    },
+    {
+        "consumer_id": "C076",
+        "name": "Community 325",
+        "monthly_usage": {
+            "April": 1847373.337,
+            "May": 2305017.57,
+            "June": 3072944.129,
+            "July": 3358425.668,
+            "August": 3318058.166,
+            "September": 3094943.441,
+            "October": 3582077.16,
+            "November": 2246580.243,
+            "December": 1964232.251,
+            "January": 1993082.367,
+            "February": 1943141.928,
+            "March": 1400768.599
+        }
+    },
+    {
+        "consumer_id": "C077",
+        "name": "Community 326",
+        "monthly_usage": {
+            "April": 11064090.03,
+            "May": 8806024.005,
+            "June": 13557735.77,
+            "July": 16002565.75,
+            "August": 12280673.88,
+            "September": 13609684.48,
+            "October": 17273286.62,
+            "November": 11205564.75,
+            "December": 14663445.65,
+            "January": 15311252.93,
+            "February": 11331149.63,
+            "March": 8994648.063
+        }
+    },
+    {
+        "consumer_id": "C078",
+        "name": "Community 332",
+        "monthly_usage": {
+            "April": 16190394.96,
+            "May": 20410249.46,
+            "June": 29628249.05,
+            "July": 32829317.45,
+            "August": 32703671.68,
+            "September": 30190995.06,
+            "October": 27220889.08,
+            "November": 17199378.07,
+            "December": 18577517.86,
+            "January": 17674359.64,
+            "February": 14255287.22,
+            "March": 13004431.66
+        }
+    },
+    {
+        "consumer_id": "C079",
+        "name": "Community 333",
+        "monthly_usage": {
+            "April": 14279136.78,
+            "May": 18630515.84,
+            "June": 24173719.99,
+            "July": 24824219.01,
+            "August": 27103870.63,
+            "September": 23940151.99,
+            "October": 21921773.2,
+            "November": 13556788.99,
+            "December": 11264657.39,
+            "January": 10079224.83,
+            "February": 9130093.901,
+            "March": 11023394.74
+        }
+    },
+    {
+        "consumer_id": "C080",
+        "name": "Community 334",
+        "monthly_usage": {
+            "April": 9899932.264,
+            "May": 12013957.97,
+            "June": 16234581.03,
+            "July": 17334256.22,
+            "August": 18099204.59,
+            "September": 16762453.95,
+            "October": 14560153.46,
+            "November": 8965336.375,
+            "December": 8200421.111,
+            "January": 7731947.346,
+            "February": 6434873.45,
+            "March": 7408119.054
+        }
+    },
+    {
+        "consumer_id": "C081",
+        "name": "Community 335",
+        "monthly_usage": {
+            "April": 27938988.0,
+            "May": 25841454.5,
+            "June": 36271764.35,
+            "July": 41083404.26,
+            "August": 31460266.29,
+            "September": 36247973.09,
+            "October": 28396311.13,
+            "November": 17173290.39,
+            "December": 22772785.91,
+            "January": 23824165.46,
+            "February": 16801744.81,
+            "March": 23589033.86
+        }
+    },
+    {
+        "consumer_id": "C082",
+        "name": "Community 336",
+        "monthly_usage": {
+            "April": 24187095.69,
+            "May": 21590074.95,
+            "June": 29276590.08,
+            "July": 32082794.16,
+            "August": 22837740.73,
+            "September": 29732512.63,
+            "October": 22654468.55,
+            "November": 18254501.13,
+            "December": 23409972.41,
+            "January": 23664711.44,
+            "February": 16575038.41,
+            "March": 20702161.59
+        }
+    },
+    {
+        "consumer_id": "C083",
+        "name": "Community 337",
+        "monthly_usage": {
+            "April": 21831368.87,
+            "May": 15184891.75,
+            "June": 25779672.47,
+            "July": 32986660.97,
+            "August": 19941156.36,
+            "September": 27441658.96,
+            "October": 21162715.83,
+            "November": 15436274.33,
+            "December": 23682105.34,
+            "January": 23784510.58,
+            "February": 19035241.8,
+            "March": 17979216.7
+        }
+    },
+    {
+        "consumer_id": "C084",
+        "name": "Community 342",
+        "monthly_usage": {
+            "April": 6818705.111,
+            "May": 9229175.27,
+            "June": 12198624.98,
+            "July": 12655488.49,
+            "August": 13878281.4,
+            "September": 12435436.25,
+            "October": 11444040.67,
+            "November": 7122690.956,
+            "December": 6101924.606,
+            "January": 5639100.231,
+            "February": 4839663.545,
+            "March": 4921722.511
+        }
+    },
+    {
+        "consumer_id": "C085",
+        "name": "Community 343",
+        "monthly_usage": {
+            "April": 19320916.02,
+            "May": 21520502.01,
+            "June": 28844051.0,
+            "July": 30956862.92,
+            "August": 28796640.51,
+            "September": 28061891.12,
+            "October": 27279772.94,
+            "November": 17899945.32,
+            "December": 18444654.15,
+            "January": 18034635.79,
+            "February": 15056783.67,
+            "March": 15979761.33
+        }
+    },
+    {
+        "consumer_id": "C086",
+        "name": "Community 345",
+        "monthly_usage": {
+            "April": 78521918.5,
+            "May": 59985992.43,
+            "June": 90237043.79,
+            "July": 100881724.3,
+            "August": 58689034.88,
+            "September": 87600636.0,
+            "October": 65845270.19,
+            "November": 51919051.89,
+            "December": 80802128.98,
+            "January": 86244092.87,
+            "February": 48610267.34,
+            "March": 66511241.77
+        }
+    },
+    {
+        "consumer_id": "C087",
+        "name": "Community 346",
+        "monthly_usage": {
+            "April": 9809598.088,
+            "May": 9086419.348,
+            "June": 9800467.472,
+            "July": 9997930.889,
+            "August": 9650594.607,
+            "September": 10147102.6,
+            "October": 13643804.86,
+            "November": 13153028.94,
+            "December": 20455346.45,
+            "January": 21794919.01,
+            "February": 20314960.37,
+            "March": 8043545.656
+        }
+    },
+    {
+        "consumer_id": "C088",
+        "name": "Community 347",
+        "monthly_usage": {
+            "April": 3778059.06,
+            "May": 4509027.377,
+            "June": 5306726.418,
+            "July": 6041560.408,
+            "August": 6587865.202,
+            "September": 5969354.815,
+            "October": 7077238.442,
+            "November": 6414058.892,
+            "December": 5892702.17,
+            "January": 6090129.836,
+            "February": 5397186.933,
+            "March": 3180008.322
+        }
+    },
+    {
+        "consumer_id": "C089",
+        "name": "Community 352",
+        "monthly_usage": {
+            "April": 10953261.6,
+            "May": 13480482.9,
+            "June": 18368706.18,
+            "July": 20427055.36,
+            "August": 20639949.69,
+            "September": 18817636.38,
+            "October": 15542733.59,
+            "November": 8604867.538,
+            "December": 7525154.804,
+            "January": 7378407.496,
+            "February": 6074320.6,
+            "March": 7534141.346
+        }
+    },
+    {
+        "consumer_id": "C090",
+        "name": "Community 353",
+        "monthly_usage": {
+            "April": 6811743.141,
+            "May": 8624901.476,
+            "June": 11781500.98,
+            "July": 12358448.89,
+            "August": 12886704.33,
+            "September": 11536683.07,
+            "October": 9459492.336,
+            "November": 5531679.715,
+            "December": 5010073.018,
+            "January": 5040788.022,
+            "February": 4129097.223,
+            "March": 4866754.855
+        }
+    },
+    {
+        "consumer_id": "C091",
+        "name": "Community 354",
+        "monthly_usage": {
+            "April": 24357485.05,
+            "May": 20700434.36,
+            "June": 39707088.49,
+            "July": 48556273.96,
+            "August": 31389766.81,
+            "September": 41693331.19,
+            "October": 26078823.67,
+            "November": 12933603.64,
+            "December": 15931315.84,
+            "January": 16820719.84,
+            "February": 10508889.71,
+            "March": 15672577.55
+        }
+    },
+    {
+        "consumer_id": "C092",
+        "name": "Community 355",
+        "monthly_usage": {
+            "April": 2032121.931,
+            "May": 2641010.224,
+            "June": 3421857.826,
+            "July": 3938889.625,
+            "August": 3977989.326,
+            "September": 3529080.065,
+            "October": 3766165.151,
+            "November": 3034410.249,
+            "December": 2383597.235,
+            "January": 2422137.48,
+            "February": 2038544.786,
+            "March": 1391887.553
+        }
+    },
+    {
+        "consumer_id": "C093",
+        "name": "Community 356",
+        "monthly_usage": {
+            "April": 7503380.436,
+            "May": 9935519.407,
+            "June": 13339934.98,
+            "July": 14574336.01,
+            "August": 15780249.54,
+            "September": 13918233.98,
+            "October": 11905771.13,
+            "November": 6812415.654,
+            "December": 5595632.743,
+            "January": 5283209.073,
+            "February": 4557277.786,
+            "March": 5301541.979
+        }
+    },
+    {
+        "consumer_id": "C094",
+        "name": "Community 357",
+        "monthly_usage": {
+            "April": 5734388.923,
+            "May": 7407151.994,
+            "June": 9955671.696,
+            "July": 10477095.18,
+            "August": 10731675.32,
+            "September": 9666963.487,
+            "October": 8741973.057,
+            "November": 5295888.883,
+            "December": 4503675.387,
+            "January": 4370721.617,
+            "February": 3582742.87,
+            "March": 4228443.026
+        }
+    },
+    {
+        "consumer_id": "C095",
+        "name": "Community 358",
+        "monthly_usage": {
+            "April": 11940215.38,
+            "May": 13578098.75,
+            "June": 17908869.72,
+            "July": 22199196.58,
+            "August": 20574396.31,
+            "September": 17068390.28,
+            "October": 16031497.35,
+            "November": 10089610.95,
+            "December": 8043478.853,
+            "January": 7619708.327,
+            "February": 6460246.555,
+            "March": 8078669.881
+        }
+    },
+    {
+        "consumer_id": "C096",
+        "name": "Community 359",
+        "monthly_usage": {
+            "April": 7365095.626,
+            "May": 9163141.055,
+            "June": 11761450.08,
+            "July": 13169732.28,
+            "August": 13365940.53,
+            "September": 11697820.99,
+            "October": 10962645.67,
+            "November": 6755339.756,
+            "December": 5430631.194,
+            "January": 5430796.968,
+            "February": 4518207.164,
+            "March": 5022088.115
+        }
+    },
+    {
+        "consumer_id": "C097",
+        "name": "Community 362",
+        "monthly_usage": {
+            "April": 8157280.117,
+            "May": 10966911.74,
+            "June": 14735082.67,
+            "July": 15963251.67,
+            "August": 17240944.16,
+            "September": 15253457.56,
+            "October": 12961764.0,
+            "November": 7880558.324,
+            "December": 6388469.84,
+            "January": 6097052.323,
+            "February": 4995319.554,
+            "March": 5765785.539
+        }
+    },
+    {
+        "consumer_id": "C098",
+        "name": "Community 363",
+        "monthly_usage": {
+            "April": 6004548.009,
+            "May": 7961560.265,
+            "June": 10797312.02,
+            "July": 11511343.51,
+            "August": 12339253.76,
+            "September": 10857671.52,
+            "October": 9588272.408,
+            "November": 5674385.763,
+            "December": 4441024.663,
+            "January": 4077758.432,
+            "February": 3643610.548,
+            "March": 4363063.139
+        }
+    },
+    {
+        "consumer_id": "C099",
+        "name": "Community 364",
+        "monthly_usage": {
+            "April": 27517293.72,
+            "May": 29178404.52,
+            "June": 35313157.13,
+            "July": 38672956.96,
+            "August": 35344308.92,
+            "September": 32744681.19,
+            "October": 31276535.66,
+            "November": 21405392.3,
+            "December": 19335722.66,
+            "January": 20522144.46,
+            "February": 18463685.88,
+            "March": 22356333.83
+        }
+    },
+    {
+        "consumer_id": "C100",
+        "name": "Community 365",
+        "monthly_usage": {
+            "April": 35804246.38,
+            "May": 34676686.5,
+            "June": 47889406.71,
+            "July": 57860827.39,
+            "August": 49139099.02,
+            "September": 48055714.06,
+            "October": 42107515.06,
+            "November": 25943824.58,
+            "December": 24081203.02,
+            "January": 25105022.55,
+            "February": 19438241.53,
+            "March": 24887091.84
+        }
+    },
+    {
+        "consumer_id": "C101",
+        "name": "Community 366",
+        "monthly_usage": {
+            "April": 12733993.44,
+            "May": 9418728.64,
+            "June": 16728600.02,
+            "July": 19923871.03,
+            "August": 12397717.34,
+            "September": 15693523.74,
+            "October": 11707095.3,
+            "November": 6475313.397,
+            "December": 11599531.05,
+            "January": 12927428.06,
+            "February": 5160275.075,
+            "March": 9984779.161
+        }
+    },
+    {
+        "consumer_id": "C102",
+        "name": "Community 367",
+        "monthly_usage": {
+            "April": 5435797.485,
+            "May": 6383017.09,
+            "June": 8501917.914,
+            "July": 9271568.828,
+            "August": 9343505.586,
+            "September": 8689466.657,
+            "October": 8823781.938,
+            "November": 5773468.63,
+            "December": 5300844.049,
+            "January": 5378379.788,
+            "February": 4704486.574,
+            "March": 4211247.382
+        }
+    },
+    {
+        "consumer_id": "C103",
+        "name": "Community 368",
+        "monthly_usage": {
+            "April": 33999700.69,
+            "May": 26641418.5,
+            "June": 37891212.07,
+            "July": 45319662.92,
+            "August": 30845318.04,
+            "September": 36533029.22,
+            "October": 29942884.27,
+            "November": 18539441.81,
+            "December": 23044735.02,
+            "January": 26660223.47,
+            "February": 15139395.31,
+            "March": 25814071.61
+        }
+    },
+    {
+        "consumer_id": "C104",
+        "name": "Community 369",
+        "monthly_usage": {
+            "April": 17749404.34,
+            "May": 20592690.95,
+            "June": 25590869.44,
+            "July": 28853837.18,
+            "August": 28557721.86,
+            "September": 25728597.47,
+            "October": 23697247.18,
+            "November": 15720751.86,
+            "December": 13273744.84,
+            "January": 13352053.28,
+            "February": 11427743.77,
+            "March": 13535281.71
+        }
+    },
+    {
+        "consumer_id": "C105",
+        "name": "Community 372",
+        "monthly_usage": {
+            "April": 9339322.236,
+            "May": 7327438.95,
+            "June": 12217778.94,
+            "July": 13552606.57,
+            "August": 9906043.549,
+            "September": 12281306.39,
+            "October": 9477065.998,
+            "November": 7092617.846,
+            "December": 5367726.39,
+            "January": 7865061.772,
+            "February": 3803914.028,
+            "March": 7790304.833
+        }
+    },
+    {
+        "consumer_id": "C106",
+        "name": "Community 373",
+        "monthly_usage": {
+            "April": 51848759.55,
+            "May": 56772588.09,
+            "June": 69809184.63,
+            "July": 80353044.04,
+            "August": 78458249.71,
+            "September": 70658275.27,
+            "October": 70023744.94,
+            "November": 49057687.86,
+            "December": 46385247.46,
+            "January": 47532111.36,
+            "February": 38162236.46,
+            "March": 40505073.27
+        }
+    },
+    {
+        "consumer_id": "C107",
+        "name": "Community 375",
+        "monthly_usage": {
+            "April": 10321256.89,
+            "May": 13148205.95,
+            "June": 17274555.04,
+            "July": 19937097.65,
+            "August": 20932760.2,
+            "September": 18350651.64,
+            "October": 16562072.92,
+            "November": 10493975.69,
+            "December": 8191326.127,
+            "January": 7740757.604,
+            "February": 6258724.408,
+            "March": 6508882.749
+        }
+    },
+    {
+        "consumer_id": "C108",
+        "name": "Community 376",
+        "monthly_usage": {
+            "April": 13608541.8,
+            "May": 16854920.49,
+            "June": 22120351.79,
+            "July": 25664560.49,
+            "August": 25673943.78,
+            "September": 22320176.29,
+            "October": 19810714.12,
+            "November": 12387023.36,
+            "December": 9988502.207,
+            "January": 9977805.939,
+            "February": 8809382.595,
+            "March": 8752725.71
+        }
+    },
+    {
+        "consumer_id": "C109",
+        "name": "Community 381",
+        "monthly_usage": {
+            "April": 49629619.26,
+            "May": 37214842.98,
+            "June": 60751746.86,
+            "July": 78475485.75,
+            "August": 54379535.93,
+            "September": 64847110.78,
+            "October": 52474949.35,
+            "November": 36402653.22,
+            "December": 50665831.46,
+            "January": 52662157.91,
+            "February": 35032095.9,
+            "March": 38395908.02
+        }
+    },
+    {
+        "consumer_id": "C110",
+        "name": "Community 382",
+        "monthly_usage": {
+            "April": 32598067.35,
+            "May": 30774871.1,
+            "June": 41967203.13,
+            "July": 46819474.22,
+            "August": 39518670.93,
+            "September": 42646897.71,
+            "October": 31919385.76,
+            "November": 24999438.73,
+            "December": 29107230.03,
+            "January": 29558640.15,
+            "February": 19630998.42,
+            "March": 27603053.56
+        }
+    },
+    {
+        "consumer_id": "C111",
+        "name": "Community 383",
+        "monthly_usage": {
+            "April": 22281671.38,
+            "May": 22987863.55,
+            "June": 26929843.56,
+            "July": 33190161.96,
+            "August": 30950038.58,
+            "September": 27845914.78,
+            "October": 26163982.47,
+            "November": 19617872.35,
+            "December": 20260165.77,
+            "January": 22312347.32,
+            "February": 16887359.75,
+            "March": 16154487.73
+        }
+    },
+    {
+        "consumer_id": "C112",
+        "name": "Community 384",
+        "monthly_usage": {
+            "April": 540355.907,
+            "May": 490829.172,
+            "June": 597194.664,
+            "July": 716463.697,
+            "August": 719908.18,
+            "September": 675701.239,
+            "October": 566258.807,
+            "November": 454686.663,
+            "December": 432165.132,
+            "January": 432680.958,
+            "February": 333164.216,
+            "March": 408681.845
+        }
+    },
+    {
+        "consumer_id": "C113",
+        "name": "Community 388",
+        "monthly_usage": {
+            "April": 17788581.92,
+            "May": 19160789.51,
+            "June": 21565388.57,
+            "July": 29343346.06,
+            "August": 26089432.26,
+            "September": 22290597.49,
+            "October": 22385208.84,
+            "November": 14026281.29,
+            "December": 12779399.68,
+            "January": 12811619.23,
+            "February": 11240652.96,
+            "March": 10701948.44
+        }
+    },
+    {
+        "consumer_id": "C114",
+        "name": "Community 390",
+        "monthly_usage": {
+            "April": 20706.681,
+            "May": 21647.876,
+            "June": 21492.876,
+            "July": 18528.128,
+            "August": 18522.406,
+            "September": 20967.061,
+            "October": 15380.2,
+            "November": 6523.031,
+            "December": 19752.499,
+            "January": 19441.596,
+            "February": 10922.874,
+            "March": 4754.762
+        }
+    },
+    {
+        "consumer_id": "C115",
+        "name": "Community 392",
+        "monthly_usage": {
+            "April": 80301177.83,
+            "May": 77244507.4,
+            "June": 97716317.89,
+            "July": 116140002.6,
+            "August": 97266004.82,
+            "September": 93851802.83,
+            "October": 86900207.54,
+            "November": 65144938.0,
+            "December": 74299724.0,
+            "January": 83703004.69,
+            "February": 62080479.17,
+            "March": 59424002.65
+        }
+    },
+    {
+        "consumer_id": "C116",
+        "name": "Community 393",
+        "monthly_usage": {
+            "April": 41218972.61,
+            "May": 39611091.55,
+            "June": 51458419.39,
+            "July": 64721230.86,
+            "August": 50390331.99,
+            "September": 55264772.89,
+            "October": 45032002.59,
+            "November": 31043597.02,
+            "December": 31698086.37,
+            "January": 37093697.66,
+            "February": 28219455.74,
+            "March": 29735176.58
+        }
+    },
+    {
+        "consumer_id": "C117",
+        "name": "Community 394",
+        "monthly_usage": {
+            "April": 23713075.46,
+            "May": 30388118.17,
+            "June": 38613702.64,
+            "July": 42929058.13,
+            "August": 42777779.08,
+            "September": 37123839.77,
+            "October": 32856374.79,
+            "November": 19780315.01,
+            "December": 14765405.51,
+            "January": 15331325.23,
+            "February": 12635092.43,
+            "March": 14378930.35
+        }
+    },
+    {
+        "consumer_id": "C118",
+        "name": "Community 411",
+        "monthly_usage": {
+            "April": 206575.122,
+            "May": 209623.91,
+            "June": 219179.476,
+            "July": 218897.536,
+            "August": 219637.768,
+            "September": 198848.278,
+            "October": 215805.54,
+            "November": 193302.594,
+            "December": 212505.854,
+            "January": 201505.839,
+            "February": 158260.07,
+            "March": 199305.93
+        }
+    },
+    {
+        "consumer_id": "C119",
+        "name": "Community 412",
+        "monthly_usage": {
+            "April": 16143162.37,
+            "May": 13735726.75,
+            "June": 21024424.27,
+            "July": 24601086.68,
+            "August": 15787126.22,
+            "September": 19336669.44,
+            "October": 13949810.02,
+            "November": 7829655.831,
+            "December": 11583330.43,
+            "January": 13366883.4,
+            "February": 9811466.77,
+            "March": 13396203.59
+        }
+    },
+    {
+        "consumer_id": "C120",
+        "name": "Community 413",
+        "monthly_usage": {
+            "April": 40923.302,
+            "May": 41564.146,
+            "June": 48372.104,
+            "July": 46911.205,
+            "August": 47340.004,
+            "September": 49261.394,
+            "October": 62669.08,
+            "November": 58306.194,
+            "December": 59696.09,
+            "January": 64170.055,
+            "February": 64299.345,
+            "March": 36906.035
+        }
+    },
+    {
+        "consumer_id": "C121",
+        "name": "Community 414",
+        "monthly_usage": {
+            "April": 11145.89,
+            "May": 28465.647,
+            "June": 36207.672,
+            "July": 38567.11,
+            "August": 59840.207,
+            "September": 45931.915,
+            "October": 25225.346,
+            "November": 13961.272,
+            "December": 9054.941,
+            "January": 3840.0
+        }
+    },
+    {
+        "consumer_id": "C122",
+        "name": "Community 415",
+        "monthly_usage": {
+            "April": 306408.513,
+            "May": 341545.994,
+            "June": 413800.141,
+            "July": 466458.313,
+            "August": 461605.96,
+            "September": 270398.411,
+            "October": 1693870.164,
+            "November": 1366035.723,
+            "December": 1572578.276,
+            "January": 2051106.905,
+            "February": 1176247.095,
+            "March": 185041.958
+        }
+    },
+    {
+        "consumer_id": "C123",
+        "name": "Community 416",
+        "monthly_usage": {
+            "April": 10443374.63,
+            "May": 13695961.18,
+            "June": 18452703.37,
+            "July": 20755403.27,
+            "August": 20952719.9,
+            "September": 18736911.2,
+            "October": 17524614.09,
+            "November": 10588806.69,
+            "December": 8503094.815,
+            "January": 7900194.187,
+            "February": 7006321.35,
+            "March": 7252076.932
+        }
+    },
+    {
+        "consumer_id": "C124",
+        "name": "Community 421",
+        "monthly_usage": {
+            "April": 9057521.833,
+            "May": 12193018.25,
+            "June": 15966327.71,
+            "July": 16692250.14,
+            "August": 17150869.08,
+            "September": 15401034.18,
+            "October": 14704380.42,
+            "November": 10069300.83,
+            "December": 7490738.174,
+            "January": 7265095.951,
+            "February": 6418158.143,
+            "March": 6151103.49
+        }
+    },
+    {
+        "consumer_id": "C125",
+        "name": "Community 422",
+        "monthly_usage": {
+            "April": 5482803.178,
+            "May": 7545143.308,
+            "June": 9891100.216,
+            "July": 10896609.83,
+            "August": 10661497.25,
+            "September": 9013524.215,
+            "October": 8504645.21,
+            "November": 5419678.827,
+            "December": 4172207.0,
+            "January": 3910161.667,
+            "February": 3368779.792,
+            "March": 3648187.413
+        }
+    },
+    {
+        "consumer_id": "C126",
+        "name": "Community 423",
+        "monthly_usage": {
+            "April": 6767472.528,
+            "May": 9369066.118,
+            "June": 12503093.31,
+            "July": 13630344.29,
+            "August": 14025789.73,
+            "September": 12024666.56,
+            "October": 11358450.39,
+            "November": 7436268.417,
+            "December": 5464866.25,
+            "January": 5070356.771,
+            "February": 4403422.613,
+            "March": 4376632.404
+        }
+    },
+    {
+        "consumer_id": "C127",
+        "name": "Community 424",
+        "monthly_usage": {
+            "April": 6168177.353,
+            "May": 8615256.28,
+            "June": 11475394.83,
+            "July": 12308683.47,
+            "August": 12490790.81,
+            "September": 10641010.41,
+            "October": 9816908.274,
+            "November": 6330028.522,
+            "December": 4529657.338,
+            "January": 4243561.2,
+            "February": 3833816.371,
+            "March": 4117386.301
+        }
+    },
+    {
+        "consumer_id": "C128",
+        "name": "Community 425",
+        "monthly_usage": {
+            "April": 1059597.359,
+            "May": 258571.428,
+            "June": 909669.359,
+            "July": 1673440.556,
+            "August": 452954.801,
+            "September": 0.0,
+            "October": 745696.09,
+            "November": 270786.649,
+            "December": 1691209.551,
+            "January": 2723673.605,
+            "February": 1084576.523,
+            "March": 1083458.547
+        }
+    },
+    {
+        "consumer_id": "C129",
+        "name": "Community 431",
+        "monthly_usage": {
+            "April": 542999.245,
+            "May": 270413.781,
+            "June": 458058.41,
+            "July": 701024.084,
+            "August": 255952.262,
+            "September": 507965.45,
+            "October": 245054.47,
+            "November": 18830.522,
+            "December": 913343.846,
+            "January": 1216751.774,
+            "February": 435324.189,
+            "March": 327623.298
+        }
+    },
+    {
+        "consumer_id": "C130",
+        "name": "Community 441",
+        "monthly_usage": {
+            "April": 41886.047,
+            "May": 62878.906,
+            "June": 70219.041,
+            "July": 74813.501,
+            "August": 76729.665,
+            "September": 71301.38,
+            "October": 58800.68,
+            "November": 37929.338,
+            "December": 25605.701,
+            "January": 20786.051,
+            "February": 20047.824,
+            "March": 27602.32
+        }
+    },
+    {
+        "consumer_id": "C131",
+        "name": "Community 442",
+        "monthly_usage": {
+            "April": 328341.29,
+            "May": 683010.031,
+            "June": 775594.749,
+            "July": 874756.462,
+            "August": 397913.468,
+            "September": 438902.826,
+            "October": 41.3,
+            "November": 137.735,
+            "December": 114.264,
+            "January": 113.455,
+            "February": 108.131
+        }
+    },
+    {
+        "consumer_id": "C132",
+        "name": "Community 500",
+        "monthly_usage": {
+            "April": 1645546.793,
+            "May": 1901385.29,
+            "June": 2064130.759,
+            "July": 2357024.971,
+            "August": 1906055.238,
+            "September": 1449486.168,
+            "October": 1985805.667,
+            "November": 1092952.734,
+            "December": 1008296.4,
+            "January": 1207730.233,
+            "February": 819444.412,
+            "March": 1317897.963
+        }
+    },
+    {
+        "consumer_id": "C133",
+        "name": "Community 511",
+        "monthly_usage": {
+            "April": 3238611.861,
+            "May": 2501722.165,
+            "June": 3501300.22,
+            "July": 4342349.458,
+            "August": 2388701.283,
+            "September": 3459706.091,
+            "October": 3551324.061,
+            "November": 2269745.923,
+            "December": 1810437.616,
+            "January": 3022138.398,
+            "February": 2240422.766,
+            "March": 2673538.872
+        }
+    },
+    {
+        "consumer_id": "C134",
+        "name": "Community 512",
+        "monthly_usage": {
+            "August": 694344.751,
+            "September": 722329.694,
+            "October": 1066964.44,
+            "November": 825771.096,
+            "December": 710395.948,
+            "January": 647310.012,
+            "February": 594302.388,
+            "March": 291820.086,
+            "April": 411409.896,
+            "May": 539459.495,
+            "June": 627255.36,
+            "July": 582421.878
+        }
+    },
+    {
+        "consumer_id": "C135",
+        "name": "Community 513",
+        "monthly_usage": {
+            "April": 787984.172,
+            "May": 708941.644,
+            "June": 1060242.352,
+            "July": 6838510.515,
+            "August": 4730808.819,
+            "September": 1201672.103,
+            "October": 3613429.81,
+            "November": 1173989.207,
+            "December": 2090311.825,
+            "January": 5945109.359,
+            "February": 3030047.175,
+            "March": 718494.587
+        }
+    },
+    {
+        "consumer_id": "C136",
+        "name": "Community 516",
+        "monthly_usage": {
+            "April": 14321376.08,
+            "May": 13807162.1,
+            "June": 17176746.79,
+            "July": 18452921.82,
+            "August": 16725611.52,
+            "September": 17429120.49,
+            "October": 23846459.51,
+            "November": 18708866.07,
+            "December": 19184035.72,
+            "January": 18923018.21,
+            "February": 20182324.2,
+            "March": 13392099.58
+        }
+    },
+    {
+        "consumer_id": "C137",
+        "name": "Community 518",
+        "monthly_usage": {
+            "April": 26383928.31,
+            "May": 26820308.67,
+            "June": 32385950.7,
+            "July": 39179972.91,
+            "August": 38011050.28,
+            "September": 33446397.62,
+            "October": 37164113.6,
+            "November": 29125961.1,
+            "December": 26014096.21,
+            "January": 27257124.55,
+            "February": 25632617.14,
+            "March": 23342755.28
+        }
+    },
+    {
+        "consumer_id": "C138",
+        "name": "Community 521",
+        "monthly_usage": {
+            "April": 16106900.79,
+            "May": 9064447.361,
+            "June": 17033655.37,
+            "July": 22779920.49,
+            "August": 11041254.28,
+            "September": 18232285.51,
+            "October": 12104239.97,
+            "November": 9973859.525,
+            "December": 15360401.0,
+            "January": 17604868.97,
+            "February": 9694714.983,
+            "March": 11637231.65
+        }
+    },
+    {
+        "consumer_id": "C139",
+        "name": "Community 531",
+        "monthly_usage": {
+            "April": 35087450.17,
+            "May": 28822583.38,
+            "June": 37273885.81,
+            "July": 50046385.59,
+            "August": 39164888.47,
+            "September": 41263757.86,
+            "October": 36520697.11,
+            "November": 29737745.19,
+            "December": 31305871.41,
+            "January": 33166940.87,
+            "February": 21544067.07,
+            "March": 29279714.72
+        }
+    },
+    {
+        "consumer_id": "C140",
+        "name": "Community 532",
+        "monthly_usage": {
+            "April": 4859763.37,
+            "May": 5371457.911,
+            "June": 5981761.497,
+            "July": 7367190.688,
+            "August": 4748864.903,
+            "September": 5386485.036,
+            "October": 8032475.779,
+            "November": 6471716.997,
+            "December": 5352993.678,
+            "January": 6382974.044,
+            "February": 6460377.234,
+            "March": 3677721.29
+        }
+    },
+    {
+        "consumer_id": "C141",
+        "name": "Community 533",
+        "monthly_usage": {
+            "April": 3600346.377,
+            "May": 3003812.7,
+            "June": 4205648.727,
+            "July": 5054929.59,
+            "August": 3833956.087,
+            "September": 4458120.562,
+            "October": 6615862.19,
+            "November": 5277667.549,
+            "December": 5097055.977,
+            "January": 5052567.494,
+            "February": 4265721.518,
+            "March": 3173758.467
+        }
+    },
+    {
+        "consumer_id": "C142",
+        "name": "Community 591",
+        "monthly_usage": {
+            "April": 118860285.4,
+            "May": 88655114.26,
+            "June": 133771245.5,
+            "July": 175055703.6,
+            "August": 103231948.0,
+            "September": 140996928.4,
+            "October": 96129776.11,
+            "November": 66554388.13,
+            "December": 90499049.88,
+            "January": 99105076.65,
+            "February": 67563253.38,
+            "March": 100166078.9
+        }
+    },
+    {
+        "consumer_id": "C143",
+        "name": "Community 592",
+        "monthly_usage": {
+            "April": 532183.85,
+            "May": 529582.285,
+            "June": 489833.192,
+            "July": 567758.926,
+            "August": 596202.996,
+            "September": 544232.351,
+            "October": 866497.88,
+            "November": 640781.33,
+            "December": 721206.809,
+            "January": 828273.382,
+            "February": 952881.109,
+            "March": 494951.27
+        }
+    },
+    {
+        "consumer_id": "C144",
+        "name": "Community 593",
+        "monthly_usage": {
+            "August": 23.74,
+            "September": 19799.61,
+            "October": 37601.85,
+            "November": 16227.998,
+            "December": 751937.516,
+            "January": 803227.05,
+            "February": 134623.332
+        }
+    },
+    {
+        "consumer_id": "C145",
+        "name": "Community 594",
+        "monthly_usage": {
+            "April": 4730528.32,
+            "May": 4755143.91,
+            "June": 6096644.224,
+            "July": 6748139.184,
+            "August": 5950046.298,
+            "September": 5866574.385,
+            "October": 8823705.607,
+            "November": 7560663.237,
+            "December": 10412974.17,
+            "January": 11663464.38,
+            "February": 15850268.23,
+            "March": 3976044.981
+        }
+    },
+    {
+        "consumer_id": "C146",
+        "name": "Community 597",
+        "monthly_usage": {
+            "April": 33765613.76,
+            "May": 29599435.48,
+            "June": 24276608.45,
+            "July": 46478227.16,
+            "August": 37040028.78,
+            "September": 32377951.43,
+            "October": 26798082.4,
+            "November": 20264627.62,
+            "December": 24904227.92,
+            "January": 26020198.27,
+            "February": 19091143.11,
+            "March": 24349228.33
+        }
+    },
+    {
+        "consumer_id": "C147",
+        "name": "Community 598",
+        "monthly_usage": {
+            "April": 53614174.89,
+            "May": 47566790.14,
+            "June": 44291356.39,
+            "July": 73537044.95,
+            "August": 60170488.8,
+            "September": 49698815.46,
+            "October": 43372654.98,
+            "November": 30862949.01,
+            "December": 38202935.71,
+            "January": 41161904.38,
+            "February": 31266444.38,
+            "March": 43349251.49
+        }
+    },
+    {
+        "consumer_id": "C148",
+        "name": "Community 599",
+        "monthly_usage": {
+            "April": 67364325.07,
+            "May": 68379271.03,
+            "June": 56699102.23,
+            "July": 95985385.89,
+            "August": 91034222.65,
+            "September": 66430540.9,
+            "October": 74162533.79,
+            "November": 44508272.06,
+            "December": 56136738.33,
+            "January": 60320323.18,
+            "February": 51579991.06,
+            "March": 52583014.83
+        }
+    },
+    {
+        "consumer_id": "C149",
+        "name": "Community 600",
+        "monthly_usage": {
+            "April": 13651643.02,
+            "May": 7979019.487,
+            "June": 16479517.7,
+            "July": 21841600.97,
+            "August": 10098431.41,
+            "September": 13682984.82,
+            "October": 7627352.31,
+            "November": 3278011.883,
+            "December": 8812903.352,
+            "January": 11796255.83,
+            "February": 6027997.917,
+            "March": 11172407.56
+        }
+    },
+    {
+        "consumer_id": "C150",
+        "name": "Community 611",
+        "monthly_usage": {
+            "April": 225427.972,
+            "May": 188582.421,
+            "June": 273630.014,
+            "July": 358407.12,
+            "August": 191150.47,
+            "September": 286516.259,
+            "October": 220596.55,
+            "November": 199922.691,
+            "December": 222154.713,
+            "January": 233487.756,
+            "February": 172087.852,
+            "March": 188560.074
+        }
+    },
+    {
+        "consumer_id": "C151",
+        "name": "Community 612",
+        "monthly_usage": {
+            "April": 3752873.245,
+            "May": 4176398.676,
+            "June": 4407480.412,
+            "July": 5950318.183,
+            "August": 5631110.443,
+            "September": 4235122.567,
+            "October": 4057836.995,
+            "November": 2686328.856,
+            "December": 2587675.096,
+            "January": 2763226.421,
+            "February": 2469754.5,
+            "March": 2686442.86
+        }
+    },
+    {
+        "consumer_id": "C152",
+        "name": "Community 613",
+        "monthly_usage": {
+            "April": 8844422.643,
+            "May": 10061314.65,
+            "June": 11659647.52,
+            "July": 14183527.88,
+            "August": 13333037.25,
+            "September": 11702695.16,
+            "October": 11450671.24,
+            "November": 7289124.699,
+            "December": 7195467.64,
+            "January": 7078756.597,
+            "February": 6556359.382,
+            "March": 6531548.591
+        }
+    },
+    {
+        "consumer_id": "C153",
+        "name": "Community 614",
+        "monthly_usage": {
+            "April": 15453027.69,
+            "May": 16686175.98,
+            "June": 18362972.54,
+            "July": 24143745.26,
+            "August": 20253054.84,
+            "September": 13909849.14,
+            "October": 17068439.26,
+            "November": 12261075.43,
+            "December": 11767191.78,
+            "January": 11282610.21,
+            "February": 10620483.53,
+            "March": 10190907.54
+        }
+    },
+    {
+        "consumer_id": "C154",
+        "name": "Community 615",
+        "monthly_usage": {
+            "April": 2613292.765,
+            "May": 2889865.83,
+            "June": 4020228.212,
+            "July": 4830912.474,
+            "August": 4007840.24,
+            "September": 3406083.118,
+            "October": 3724791.141,
+            "November": 2523077.928,
+            "December": 3774892.994,
+            "January": 2920402.249,
+            "February": 2042648.655,
+            "March": 1740969.621
+        }
+    },
+    {
+        "consumer_id": "C155",
+        "name": "Community 616",
+        "monthly_usage": {
+            "April": 1915654.911,
+            "May": 1924313.635,
+            "June": 1870894.577,
+            "July": 2745128.342,
+            "August": 2006390.413,
+            "September": 1642219.758,
+            "October": 2791425.845,
+            "November": 1344006.282,
+            "December": 2155058.309,
+            "January": 2006772.691,
+            "February": 1783742.696,
+            "March": 1442579.942
+        }
+    },
+    {
+        "consumer_id": "C156",
+        "name": "Community 617",
+        "monthly_usage": {
+            "April": 1964056.395,
+            "May": 2551332.923,
+            "June": 3229048.865,
+            "July": 3809987.86,
+            "August": 3677570.658,
+            "September": 2870615.835,
+            "October": 3405323.253,
+            "November": 3558107.001,
+            "December": 3247411.945,
+            "January": 3039810.38,
+            "February": 2769228.715,
+            "March": 1123475.234
+        }
+    },
+    {
+        "consumer_id": "C157",
+        "name": "Community 618",
+        "monthly_usage": {
+            "April": 4824063.256,
+            "May": 5919732.15,
+            "June": 6760113.546,
+            "July": 8505638.92,
+            "August": 8348846.623,
+            "September": 7758119.363,
+            "October": 8174071.123,
+            "November": 5880889.336,
+            "December": 4902420.254,
+            "January": 5128103.005,
+            "February": 5280075.491,
+            "March": 3577726.563
+        }
+    },
+    {
+        "consumer_id": "C158",
+        "name": "Community 621",
+        "monthly_usage": {
+            "April": 42152432.95,
+            "May": 49243918.39,
+            "June": 56569223.6,
+            "July": 73161462.96,
+            "August": 70254444.22,
+            "September": 54446345.48,
+            "October": 51033980.55,
+            "November": 27064263.33,
+            "December": 25572877.39,
+            "January": 25962979.48,
+            "February": 21715892.45,
+            "March": 25871559.07
+        }
+    },
+    {
+        "consumer_id": "C159",
+        "name": "Community 622",
+        "monthly_usage": {
+            "April": 1670340.259,
+            "May": 1815091.718,
+            "June": 2147234.16,
+            "July": 2646852.439,
+            "August": 2626677.357,
+            "September": 1985766.069,
+            "October": 2188063.101,
+            "November": 1494940.365,
+            "December": 1395594.071,
+            "January": 1484657.041,
+            "February": 1217816.392,
+            "March": 1194239.418
+        }
+    },
+    {
+        "consumer_id": "C160",
+        "name": "Community 624",
+        "monthly_usage": {
+            "April": 3324822.829,
+            "May": 4075473.77,
+            "June": 5359519.08,
+            "July": 6464193.545,
+            "August": 6460049.491,
+            "September": 4824815.653,
+            "October": 4578931.603,
+            "November": 3052852.614,
+            "December": 2992455.235,
+            "January": 3181020.573,
+            "February": 2808150.289,
+            "March": 1952758.607
+        }
+    },
+    {
+        "consumer_id": "C161",
+        "name": "Community 626",
+        "monthly_usage": {
+            "April": 23244835.8,
+            "May": 29421923.15,
+            "June": 35881807.77,
+            "July": 40310337.22,
+            "August": 40604389.33,
+            "September": 35457240.92,
+            "October": 35246666.88,
+            "November": 26185666.7,
+            "December": 21297592.4,
+            "January": 21974211.15,
+            "February": 18736122.8,
+            "March": 15502742.81
+        }
+    },
+    {
+        "consumer_id": "C162",
+        "name": "Community 630",
+        "monthly_usage": {
+            "April": 3599721.117,
+            "May": 3700761.441,
+            "June": 4284001.958,
+            "July": 5222551.383,
+            "August": 4708250.382,
+            "September": 4059223.036,
+            "October": 3958255.01,
+            "November": 2497205.166,
+            "December": 2477611.775,
+            "January": 2847478.686,
+            "February": 1691981.094,
+            "March": 2529317.763
+        }
+    },
+    {
+        "consumer_id": "C163",
+        "name": "Community 631",
+        "monthly_usage": {
+            "April": 1707225.257,
+            "May": 1562954.343,
+            "June": 1309697.324,
+            "July": 2802230.93,
+            "August": 2689403.322,
+            "September": 2843642.788,
+            "October": 4663524.421,
+            "November": 4904513.199,
+            "December": 4683269.005,
+            "January": 5540536.307,
+            "February": 4546400.847,
+            "March": 1303939.069
+        }
+    },
+    {
+        "consumer_id": "C164",
+        "name": "Community 641",
+        "monthly_usage": {
+            "April": 918677.089,
+            "May": 1087377.061,
+            "June": 1256684.464,
+            "July": 1390447.908,
+            "August": 1267624.304,
+            "September": 1002834.939,
+            "October": 961692.34,
+            "November": 529683.347,
+            "December": 493042.067,
+            "January": 676521.936,
+            "February": 621925.812,
+            "March": 567670.495
+        }
+    },
+    {
+        "consumer_id": "C165",
+        "name": "Community 643",
+        "monthly_usage": {
+            "April": 4520951.298,
+            "May": 5978555.462,
+            "June": 7907519.723,
+            "July": 8565372.708,
+            "August": 8644432.853,
+            "September": 7415338.299,
+            "October": 6872969.004,
+            "November": 4455064.818,
+            "December": 3332759.662,
+            "January": 3216288.341,
+            "February": 2812378.735,
+            "March": 2895170.585
+        }
+    },
+    {
+        "consumer_id": "C166",
+        "name": "Community 645",
+        "monthly_usage": {
+            "April": 8531260.105,
+            "May": 9772097.236,
+            "June": 12024345.13,
+            "July": 15244002.22,
+            "August": 12772669.93,
+            "September": 9460552.99,
+            "October": 14126531.27,
+            "November": 10631945.38,
+            "December": 8728307.122,
+            "January": 8957194.795,
+            "February": 7020298.581,
+            "March": 4955772.477
+        }
+    },
+    {
+        "consumer_id": "C167",
+        "name": "Community 646",
+        "monthly_usage": {
+            "January": 2078130.185,
+            "February": 2158334.647,
+            "March": 1462088.163,
+            "April": 1554183.105,
+            "May": 1575455.121,
+            "June": 1684747.272,
+            "July": 1719163.98,
+            "August": 1846594.937,
+            "September": 1690933.212,
+            "October": 2333233.12,
+            "November": 1823493.236,
+            "December": 1805585.103
+        }
+    },
+    {
+        "consumer_id": "C168",
+        "name": "Community 648",
+        "monthly_usage": {
+            "April": 12041076.79,
+            "May": 14216204.19,
+            "June": 17439297.65,
+            "July": 19886973.14,
+            "August": 18656264.49,
+            "September": 15433611.93,
+            "October": 15501021.74,
+            "November": 10825810.23,
+            "December": 10456983.6,
+            "January": 11699982.8,
+            "February": 9308084.012,
+            "March": 7860680.106
+        }
+    },
+    {
+        "consumer_id": "C169",
+        "name": "Community 664",
+        "monthly_usage": {
+            "April": 11726940.26,
+            "May": 15491097.1,
+            "June": 20746691.45,
+            "July": 21946936.26,
+            "August": 22104784.91,
+            "September": 20607753.22,
+            "October": 16412890.97,
+            "November": 9132226.855,
+            "December": 7391558.987,
+            "January": 7576831.049,
+            "February": 6460568.834,
+            "March": 7708064.437
+        }
+    },
+    {
+        "consumer_id": "C170",
+        "name": "Community 665",
+        "monthly_usage": {
+            "April": 4360729.539,
+            "May": 6020255.346,
+            "June": 7786063.546,
+            "July": 8429810.668,
+            "August": 8435541.094,
+            "September": 7457813.181,
+            "October": 6882803.726,
+            "November": 4095130.746,
+            "December": 3333946.16,
+            "January": 3384374.232,
+            "February": 2974001.135,
+            "March": 2670676.774
+        }
+    },
+    {
+        "consumer_id": "C171",
+        "name": "Community 671",
+        "monthly_usage": {
+            "April": 8638969.86,
+            "May": 10400959.28,
+            "June": 13995952.59,
+            "July": 16324067.17,
+            "August": 16189310.84,
+            "September": 13978736.04,
+            "October": 11569619.75,
+            "November": 7793947.908,
+            "December": 6227297.871,
+            "January": 5936728.349,
+            "February": 5092750.096,
+            "March": 5391635.205
+        }
+    },
+    {
+        "consumer_id": "C172",
+        "name": "Community 672",
+        "monthly_usage": {
+            "April": 4674938.101,
+            "May": 5554110.616,
+            "June": 6392782.694,
+            "July": 8741444.201,
+            "August": 8413820.18,
+            "September": 7023043.012,
+            "October": 7356086.355,
+            "November": 5629769.898,
+            "December": 6068644.214,
+            "January": 5964330.782,
+            "February": 4561055.539,
+            "March": 3161884.519
+        }
+    },
+    {
+        "consumer_id": "C173",
+        "name": "Community 673",
+        "monthly_usage": {
+            "April": 6071106.814,
+            "May": 5381142.803,
+            "June": 6865110.531,
+            "July": 8498284.993,
+            "August": 7390155.944,
+            "September": 7602629.068,
+            "October": 7028172.673,
+            "November": 5662764.637,
+            "December": 8565988.247,
+            "January": 8658455.532,
+            "February": 6252234.786,
+            "March": 3766527.718
+        }
+    },
+    {
+        "consumer_id": "C174",
+        "name": "Community 674",
+        "monthly_usage": {
+            "April": 10581845.83,
+            "May": 9165420.116,
+            "June": 11853394.55,
+            "July": 14750169.67,
+            "August": 10800286.9,
+            "September": 11891568.85,
+            "October": 14329801.03,
+            "November": 10140378.53,
+            "December": 7921320.372,
+            "January": 8365006.858,
+            "February": 6917424.939,
+            "March": 8499187.558
+        }
+    },
+    {
+        "consumer_id": "C175",
+        "name": "Community 675",
+        "monthly_usage": {
+            "April": 3334393.39,
+            "May": 3313512.527,
+            "June": 4479777.604,
+            "July": 5404197.633,
+            "August": 4422004.858,
+            "September": 4244117.274,
+            "October": 3626248.904,
+            "November": 2473239.361,
+            "December": 3309678.315,
+            "January": 3603671.932,
+            "February": 2476537.568,
+            "March": 2778807.149
+        }
+    },
+    {
+        "consumer_id": "C176",
+        "name": "Community 676",
+        "monthly_usage": {
+            "April": 5524529.248,
+            "May": 8328561.266,
+            "June": 11005747.46,
+            "July": 12269297.61,
+            "August": 12954067.03,
+            "September": 11715603.02,
+            "October": 11103102.45,
+            "November": 6955628.748,
+            "December": 4835914.553,
+            "January": 5501139.011,
+            "February": 4683571.271,
+            "March": 3249222.071
+        }
+    },
+    {
+        "consumer_id": "C177",
+        "name": "Community 677",
+        "monthly_usage": {
+            "July": 47310.85,
+            "August": 31560.727,
+            "September": 24763.004,
+            "October": 95126.494,
+            "November": 269140.733,
+            "December": 501110.432,
+            "January": 516249.943,
+            "February": 461712.335
+        }
+    },
+    {
+        "consumer_id": "C178",
+        "name": "Community 681",
+        "monthly_usage": {
+            "April": 14921993.85,
+            "May": 17690971.31,
+            "June": 21728142.95,
+            "July": 25885305.3,
+            "August": 26807471.6,
+            "September": 23817559.96,
+            "October": 22555011.72,
+            "November": 18278911.94,
+            "December": 16650816.68,
+            "January": 18023577.02,
+            "February": 14812970.67,
+            "March": 9585796.558
+        }
+    },
+    {
+        "consumer_id": "C179",
+        "name": "Community 682",
+        "monthly_usage": {
+            "April": 11197866.62,
+            "May": 12843774.67,
+            "June": 15235459.27,
+            "July": 17143042.97,
+            "August": 16429768.76,
+            "September": 15371276.58,
+            "October": 15300791.96,
+            "November": 11380244.75,
+            "December": 8899170.028,
+            "January": 9505695.818,
+            "February": 8426189.449,
+            "March": 8386635.948
+        }
+    },
+    {
+        "consumer_id": "C180",
+        "name": "Community 683",
+        "monthly_usage": {
+            "April": 5630188.19,
+            "May": 5893301.822,
+            "June": 1799841.211,
+            "July": 9349090.977,
+            "August": 9483811.646,
+            "September": 7715411.837,
+            "October": 6219263.122,
+            "November": 2480909.083,
+            "December": 2055605.366,
+            "January": 3344068.228,
+            "February": 2840066.407,
+            "March": 3565531.67
+        }
+    },
+    {
+        "consumer_id": "C181",
+        "name": "Community 684",
+        "monthly_usage": {
+            "April": 5226410.673,
+            "May": 6263922.714,
+            "June": 7368198.239,
+            "July": 9053178.828,
+            "August": 9040741.705,
+            "September": 7816341.742,
+            "October": 7519349.071,
+            "November": 4750883.02,
+            "December": 3591814.227,
+            "January": 4059177.77,
+            "February": 3919428.281,
+            "March": 3609777.71
+        }
+    },
+    {
+        "consumer_id": "C182",
+        "name": "Community 685",
+        "monthly_usage": {
+            "April": 15050184.85,
+            "May": 14256116.8,
+            "June": 6525763.939,
+            "July": 20605032.65,
+            "August": 19670144.75,
+            "September": 14458239.41,
+            "October": 15955751.91,
+            "November": 10569069.51,
+            "December": 12122813.24,
+            "January": 15419308.79,
+            "February": 11386993.38,
+            "March": 10665800.72
+        }
+    },
+    {
+        "consumer_id": "C183",
+        "name": "Community 686",
+        "monthly_usage": {
+            "December": 4756.171,
+            "January": 22186.707,
+            "February": 63433.53
+        }
+    },
+    {
+        "consumer_id": "C184",
+        "name": "Community 700",
+        "monthly_usage": {
+            "April": 2418143.773,
+            "May": 2421946.438,
+            "June": 3084562.72,
+            "July": 4315370.303,
+            "August": 2848545.261,
+            "September": 2256925.972,
+            "October": 2046393.82,
+            "November": 1086470.072,
+            "December": 1308442.48,
+            "January": 1682497.119,
+            "February": 1282030.67,
+            "March": 1519392.613
+        }
+    },
+    {
+        "consumer_id": "C185",
+        "name": "Community 711",
+        "monthly_usage": {
+            "April": 3233976.915,
+            "May": 2863638.951,
+            "June": 3435044.389,
+            "July": 4744576.997,
+            "August": 3825740.598,
+            "September": 2683868.009,
+            "October": 2823642.387,
+            "November": 1637268.633,
+            "December": 2069912.981,
+            "January": 2984843.676,
+            "February": 2122021.07,
+            "March": 2136561.854
+        }
+    },
+    {
+        "consumer_id": "C186",
+        "name": "Community 721",
+        "monthly_usage": {
+            "April": 9383297.706,
+            "May": 5782929.393,
+            "June": 9788592.169,
+            "July": 13087832.74,
+            "August": 7607371.389,
+            "September": 8773509.853,
+            "October": 5702087.551,
+            "November": 2458373.94,
+            "December": 6686970.494,
+            "January": 7686501.736,
+            "February": 3137482.348,
+            "March": 6658333.067
+        }
+    },
+    {
+        "consumer_id": "C187",
+        "name": "Community 724",
+        "monthly_usage": {
+            "January": 66783.108,
+            "February": 79772.426,
+            "March": 58560.539,
+            "April": 85983.859,
+            "May": 59611.306,
+            "June": 103163.323,
+            "July": 137854.799,
+            "August": 44751.734,
+            "September": 92297.24,
+            "October": 103942.38,
+            "November": 98507.01,
+            "December": 31815.784
+        }
+    },
+    {
+        "consumer_id": "C188",
+        "name": "Community 731",
+        "monthly_usage": {
+            "April": 643104.96,
+            "May": 820591.595,
+            "June": 784968.082,
+            "July": 1403989.267,
+            "August": 1305395.587,
+            "September": 839065.787,
+            "October": 964553.62,
+            "November": 606798.482,
+            "December": 509121.776,
+            "January": 501804.322,
+            "February": 471475.801,
+            "March": 362637.412
+        }
+    },
+    {
+        "consumer_id": "C189",
+        "name": "Community 735",
+        "monthly_usage": {
+            "April": 93792.031,
+            "May": 129403.789,
+            "June": 168025.68,
+            "July": 210564.216,
+            "August": 190504.932,
+            "September": 87560.667,
+            "October": 144248.0,
+            "November": 86257.58,
+            "December": 72051.765,
+            "January": 68190.282,
+            "February": 65657.951,
+            "March": 53216.225
+        }
+    },
+    {
+        "consumer_id": "C190",
+        "name": "Community 736",
+        "monthly_usage": {
+            "April": 33795.145,
+            "May": 47814.288,
+            "June": 63764.42,
+            "July": 71598.287,
+            "August": 73909.74,
+            "September": 59460.943,
+            "October": 89902.06,
+            "November": 77722.016,
+            "December": 71758.533,
+            "January": 72052.216,
+            "February": 73903.211,
+            "March": 24899.107
+        }
+    },
+    {
+        "consumer_id": "C191",
+        "name": "Community 799",
+        "monthly_usage": {
+            "April": 114.956,
+            "May": 168.287,
+            "June": 188.505,
+            "July": 144.246,
+            "August": 144.453,
+            "September": 126.443,
+            "October": 113.34,
+            "November": 97.335,
+            "December": 104.423,
+            "January": 104.41,
+            "February": 89.807,
+            "March": 100.65
+        }
+    },
+    {
+        "consumer_id": "C192",
+        "name": "Community 800",
+        "monthly_usage": {
+            "April": 15246926.33,
+            "May": 12533070.19,
+            "June": 17155282.49,
+            "July": 23448213.12,
+            "August": 15473649.06,
+            "September": 16524287.9,
+            "October": 13240123.69,
+            "November": 5897751.225,
+            "December": 9353728.239,
+            "January": 10526583.42,
+            "February": 6652063.496,
+            "March": 9615683.684
+        }
+    },
+    {
+        "consumer_id": "C193",
+        "name": "Community 811",
+        "monthly_usage": {
+            "April": 2032066.532,
+            "May": 2428583.762,
+            "June": 2792780.854,
+            "July": 3597390.207,
+            "August": 3292171.742,
+            "September": 2631416.541,
+            "October": 2667384.344,
+            "November": 1978962.496,
+            "December": 1906658.478,
+            "January": 2350236.365,
+            "February": 2230577.219,
+            "March": 1351655.029
+        }
+    },
+    {
+        "consumer_id": "C194",
+        "name": "Community 812",
+        "monthly_usage": {
+            "April": 4191565.13,
+            "May": 3839250.476,
+            "June": 3633503.715,
+            "July": 4469806.271,
+            "August": 4036165.744,
+            "September": 3733102.819,
+            "October": 4309787.427,
+            "November": 3391681.384,
+            "December": 3908564.489,
+            "January": 4351593.927,
+            "February": 3483916.03,
+            "March": 2953587.43
+        }
+    },
+    {
+        "consumer_id": "C195",
+        "name": "Community 813",
+        "monthly_usage": {
+            "April": 1989407.736,
+            "May": 1267029.758,
+            "June": 2194094.695,
+            "July": 2800907.073,
+            "August": 1662549.472,
+            "September": 1290701.315,
+            "October": 1543508.25,
+            "November": 1367608.965,
+            "December": 1738391.903,
+            "January": 1834776.839,
+            "February": 1462721.15,
+            "March": 1490763.671
+        }
+    },
+    {
+        "consumer_id": "C196",
+        "name": "Community 814",
+        "monthly_usage": {
+            "April": 1756072.844,
+            "May": 1669847.592,
+            "June": 1222911.88,
+            "July": 2502361.079,
+            "August": 2271824.957,
+            "September": 1193096.73,
+            "October": 3821544.244,
+            "November": 3432094.619,
+            "December": 3595843.938,
+            "January": 5050670.342,
+            "February": 3030931.992,
+            "March": 944184.808
+        }
+    },
+    {
+        "consumer_id": "C197",
+        "name": "Community 821",
+        "monthly_usage": {
+            "October": 57059.32,
+            "November": 183667.984,
+            "December": 236556.363,
+            "January": 198396.858,
+            "February": 221290.402
+        }
+    },
+    {
+        "consumer_id": "C198",
+        "name": "Community 824",
+        "monthly_usage": {
+            "April": 991926.882,
+            "May": 1202614.423,
+            "June": 1436163.772,
+            "July": 1596293.986,
+            "August": 1604433.26,
+            "September": 1363720.21,
+            "October": 1216301.49,
+            "November": 801891.773,
+            "December": 708991.729,
+            "January": 781491.207,
+            "February": 669544.568,
+            "March": 733286.697
+        }
+    },
+    {
+        "consumer_id": "C199",
+        "name": "Community 826",
+        "monthly_usage": {
+            "April": 7134.769,
+            "May": 10517.369,
+            "June": 15125.539,
+            "July": 16004.891,
+            "August": 17544.815,
+            "September": 13186.972,
+            "October": 7135.05,
+            "November": 10380.677,
+            "December": 6439.562,
+            "January": 4209.423,
+            "February": 8209.338,
+            "March": 1844.965
+        }
+    },
+    {
+        "consumer_id": "C200",
+        "name": "Community 831",
+        "monthly_usage": {
+            "April": 454146.692,
+            "May": 614518.649,
+            "June": 787732.604,
+            "July": 885309.714,
+            "August": 875192.076,
+            "September": 755982.209,
+            "October": 692247.72,
+            "November": 453213.872,
+            "December": 374740.585,
+            "January": 372403.687,
+            "February": 362991.062,
+            "March": 286833.096
+        }
+    },
+    {
+        "consumer_id": "C201",
+        "name": "Community 835",
+        "monthly_usage": {
+            "October": 162441.82,
+            "November": 131318.818,
+            "December": 112056.176,
+            "January": 114350.154,
+            "February": 97857.217
+        }
+    },
+    {
+        "consumer_id": "C202",
+        "name": "Community 841",
+        "monthly_usage": {
+            "April": 802207.483,
+            "May": 848482.348,
+            "June": 969150.874,
+            "July": 1238693.967,
+            "August": 1243662.222,
+            "September": 1078141.209,
+            "October": 1126000.4,
+            "November": 916976.68,
+            "December": 747136.631,
+            "January": 815833.428,
+            "February": 930086.632,
+            "March": 357963.437
+        }
+    },
+    {
+        "consumer_id": "C203",
+        "name": "Community 845",
+        "monthly_usage": {
+            "April": 21291.213,
+            "May": 29112.15,
+            "June": 35670.752,
+            "July": 39300.641,
+            "August": 37075.406,
+            "September": 30889.517,
+            "October": 61409.42,
+            "November": 82505.607,
+            "December": 67156.879,
+            "January": 64463.826,
+            "February": 61496.658,
+            "March": 12135.191
+        }
+    },
+    {
+        "consumer_id": "C204",
+        "name": "Community 847",
+        "monthly_usage": {
+            "January": 93081.144,
+            "February": 92391.931,
+            "March": 18541.372,
+            "April": 24971.493,
+            "May": 32053.563,
+            "June": 31189.359,
+            "July": 30293.571,
+            "August": 32631.288,
+            "September": 28949.894,
+            "October": 68412.15,
+            "November": 94821.612,
+            "December": 85484.331
+        }
+    },
+    {
+        "consumer_id": "C205",
+        "name": "Community 851",
+        "monthly_usage": {
+            "October": 5503.09,
+            "November": 7633.538,
+            "December": 7557.953,
+            "January": 6421.18,
+            "February": 5499.201
+        }
+    },
+    {
+        "consumer_id": "C206",
+        "name": "Community 857",
+        "monthly_usage": {
+            "October": 13166.93,
+            "November": 21353.902,
+            "December": 12703.923,
+            "January": 13418.415,
+            "February": 14195.559
+        }
+    },
+    {
+        "consumer_id": "C207",
+        "name": "Community 861",
+        "monthly_usage": {
+            "October": 8613.25,
+            "November": 14223.537,
+            "December": 17329.586,
+            "January": 30168.739,
+            "February": 28241.847
+        }
+    },
+    {
+        "consumer_id": "C208",
+        "name": "Community 891",
+        "monthly_usage": {
+            "April": 4992353.453,
+            "May": 5789170.631,
+            "June": 4942635.542,
+            "July": 7624489.172,
+            "August": 7129392.029,
+            "September": 4859837.951,
+            "October": 5643777.341,
+            "November": 3678585.991,
+            "December": 3058608.725,
+            "January": 3583145.079,
+            "February": 3277853.957,
+            "March": 3294954.711
+        }
+    },
+    {
+        "consumer_id": "C209",
+        "name": "Community 900",
+        "monthly_usage": {
+            "April": 13264481.64,
+            "May": 8515267.139,
+            "June": 13640649.15,
+            "July": 16366089.28,
+            "August": 9267678.06,
+            "September": 10374257.76,
+            "October": 8042979.645,
+            "November": 4746247.426,
+            "December": 6388657.404,
+            "January": 10002573.46,
+            "February": 5173212.069,
+            "March": 9780749.19
+        }
+    },
+    {
+        "consumer_id": "C210",
+        "name": "Community 911",
+        "monthly_usage": {
+            "April": 1945417.834,
+            "May": 2258241.596,
+            "June": 2700113.117,
+            "July": 2851794.844,
+            "August": 2756524.404,
+            "September": 2351694.952,
+            "October": 2282284.59,
+            "November": 1647210.21,
+            "December": 1561108.866,
+            "January": 1604117.23,
+            "February": 1389090.182,
+            "March": 1584263.539
+        }
+    },
+    {
+        "consumer_id": "C211",
+        "name": "Community 912",
+        "monthly_usage": {
+            "April": 121424.956,
+            "May": 135267.587,
+            "June": 140706.795,
+            "July": 175505.224,
+            "August": 165480.452,
+            "September": 134591.416,
+            "October": 141743.86,
+            "November": 109580.502,
+            "December": 116448.059,
+            "January": 109548.187,
+            "February": 77281.919,
+            "March": 70578.03
+        }
+    },
+    {
+        "consumer_id": "C212",
+        "name": "Community 913",
+        "monthly_usage": {
+            "April": 1095253.115,
+            "May": 1265441.811,
+            "June": 1536519.128,
+            "July": 1567110.313,
+            "August": 1381858.808,
+            "September": 1110522.616,
+            "October": 1419320.14,
+            "November": 938467.562,
+            "December": 866752.453,
+            "January": 1101482.271,
+            "February": 972931.82,
+            "March": 489325.609
+        }
+    },
+    {
+        "consumer_id": "C213",
+        "name": "Community 914",
+        "monthly_usage": {
+            "October": 110910.12,
+            "November": 35284.725,
+            "December": 4782.767,
+            "January": 115520.314,
+            "February": 149396.305
+        }
+    },
+    {
+        "consumer_id": "C214",
+        "name": "Community 915",
+        "monthly_usage": {
+            "April": 448648.68,
+            "May": 542421.334,
+            "June": 537443.637,
+            "July": 491644.781,
+            "August": 252849.076,
+            "September": 433183.926,
+            "October": 752711.18,
+            "November": 717189.032,
+            "December": 611741.772,
+            "January": 796312.031,
+            "February": 812590.154,
+            "March": 354839.396
+        }
+    },
+    {
+        "consumer_id": "C215",
+        "name": "Community 916",
+        "monthly_usage": {
+            "April": 54993.437,
+            "May": 51239.698,
+            "June": 50963.166,
+            "July": 94789.506,
+            "August": 154026.976,
+            "September": 210472.695,
+            "October": 529175.362,
+            "November": 595782.495,
+            "December": 421035.427,
+            "January": 499893.599,
+            "February": 475820.47,
+            "March": 17822.015
+        }
+    },
+    {
+        "consumer_id": "C216",
+        "name": "Community 917",
+        "monthly_usage": {
+            "April": 1239197.695,
+            "May": 1107331.707,
+            "June": 1195698.547,
+            "July": 1324462.677,
+            "August": 1412593.99,
+            "September": 1447003.752,
+            "October": 919095.51,
+            "November": 1141675.397,
+            "December": 969131.449,
+            "January": 1177818.591,
+            "February": 603306.931,
+            "March": 959206.202
+        }
+    },
+    {
+        "consumer_id": "C217",
+        "name": "Community 918",
+        "monthly_usage": {
+            "October": 3983.795,
+            "November": 18142.796,
+            "December": 40542.925,
+            "January": 369720.822,
+            "February": 181728.531
+        }
+    },
+    {
+        "consumer_id": "C218",
+        "name": "Community 919",
+        "monthly_usage": {
+            "October": 0.0,
+            "November": 0.0,
+            "December": 0.0,
+            "January": 50.988,
+            "February": 66.488
+        }
+    },
+    {
+        "consumer_id": "C219",
+        "name": "Community 921",
+        "monthly_usage": {
+            "April": 2772368.521,
+            "May": 4102413.622,
+            "June": 5433865.765,
+            "July": 5904945.607,
+            "August": 6433253.578,
+            "September": 5703227.682,
+            "October": 5092291.16,
+            "November": 3426441.255,
+            "December": 2406134.977,
+            "January": 2388692.442,
+            "February": 2090341.844,
+            "March": 1664833.201
+        }
+    },
+    {
+        "consumer_id": "C220",
+        "name": "Community 922",
+        "monthly_usage": {
+            "September": 2405677.332,
+            "October": 2524907.27,
+            "November": 2564893.652,
+            "December": 3714919.036,
+            "January": 4487382.178,
+            "February": 3565903.108,
+            "March": 735983.424,
+            "April": 1232368.607,
+            "May": 1698297.604,
+            "June": 2178586.128,
+            "July": 2481891.985,
+            "August": 2572519.704
+        }
+    },
+    {
+        "consumer_id": "C221",
+        "name": "Community 923",
+        "monthly_usage": {
+            "October": 0.0,
+            "November": 0.0,
+            "January": 0.0,
+            "February": 1619.505
+        }
+    },
+    {
+        "consumer_id": "C222",
+        "name": "Community 924",
+        "monthly_usage": {
+            "October": 117377.92,
+            "November": 259260.48,
+            "December": 259622.836,
+            "January": 238313.742,
+            "February": 257129.317
+        }
+    },
+    {
+        "consumer_id": "C223",
+        "name": "Community 925",
+        "monthly_usage": {
+            "October": 228578.98,
+            "November": 62927.966,
+            "December": 2916.593,
+            "January": 115434.468,
+            "February": 187004.144
+        }
+    },
+    {
+        "consumer_id": "C224",
+        "name": "Community 931",
+        "monthly_usage": {
+            "April": 2683865.634,
+            "May": 3234213.141,
+            "June": 4164590.969,
+            "July": 5013210.209,
+            "August": 5240404.474,
+            "September": 4668558.584,
+            "October": 4991023.584,
+            "November": 3393593.965,
+            "December": 2418451.208,
+            "January": 2416756.024,
+            "February": 2296352.031,
+            "March": 1531498.93
+        }
+    },
+    {
+        "consumer_id": "C225",
+        "name": "Community 941",
+        "monthly_usage": {
+            "April": 463531.831,
+            "May": 457784.591,
+            "June": 600347.37,
+            "July": 824133.363,
+            "August": 310310.496,
+            "September": 536636.589,
+            "October": 818045.37,
+            "November": 591497.148,
+            "December": 364865.644,
+            "January": 538840.955,
+            "February": 505581.002,
+            "March": 297127.82
+        }
+    },
+    {
+        "consumer_id": "C226",
+        "name": "Community 945",
+        "monthly_usage": {
+            "October": 30559.62,
+            "November": 49241.381,
+            "December": 35764.741,
+            "January": 48252.284,
+            "February": 46147.827
+        }
+    },
+    {
+        "consumer_id": "C227",
+        "name": "Community 951",
+        "monthly_usage": {
+            "April": 492926.441,
+            "May": 243484.601,
+            "June": 817772.328,
+            "July": 956628.394,
+            "August": 1528304.265,
+            "September": 1285287.02,
+            "October": 1249213.29,
+            "November": 546893.347,
+            "December": 473425.718,
+            "January": 653076.809,
+            "February": 709466.638,
+            "March": 345225.581
+        }
+    },
+    {
+        "consumer_id": "C228",
+        "name": "Community 961",
+        "monthly_usage": {
+            "April": 389268.086,
+            "May": 498473.551,
+            "June": 704033.294,
+            "July": 827416.77,
+            "August": 847465.869,
+            "September": 788526.632,
+            "October": 1124901.14,
+            "November": 1276795.165,
+            "December": 6315562.664,
+            "January": 6817471.898,
+            "February": 1862738.841,
+            "March": 219457.008
+        }
+    },
+    {
+        "consumer_id": "C229",
+        "name": "Community 967",
+        "monthly_usage": {
+            "April": 59502.772,
+            "May": 70328.907,
+            "June": 91607.872,
+            "July": 96995.163,
+            "August": 76793.324,
+            "September": 87447.575,
+            "October": 132787.88,
+            "November": 129198.025,
+            "December": 90198.803,
+            "January": 122388.711,
+            "February": 125962.212,
+            "March": 47144.947
+        }
+    },
+    {
+        "consumer_id": "C230",
+        "name": "Community 971",
+        "monthly_usage": {
+            "June": 783.893,
+            "July": 1273.911,
+            "August": 1026.124,
+            "September": 335.612,
+            "October": 389859.6,
+            "November": 334204.28,
+            "December": 242445.177,
+            "January": 269073.522,
+            "February": 240798.769
+        }
+    },
+    {
+        "consumer_id": "C231",
+        "name": "Community 981",
+        "monthly_usage": {
+            "December": 74116.383,
+            "January": 101928.327,
+            "February": 92352.489,
+            "March": 18430.157,
+            "April": 24981.696,
+            "May": 4983.347,
+            "June": 37966.286,
+            "July": 99714.181,
+            "August": 107380.787,
+            "September": 89585.036,
+            "October": 112651.71,
+            "November": 58955.186
+        }
+    },
+    {
+        "consumer_id": "C232",
+        "name": "Community 987",
+        "monthly_usage": {
+            "October": 315.87,
+            "November": 559.04,
+            "December": 497.416,
+            "January": 4391.2,
+            "February": 7757.116
+        }
+    }
+]
